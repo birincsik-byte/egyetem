@@ -647,6 +647,51 @@ table.kpi td:first-child{white-space:nowrap}
 .slide.cvr .lead{margin-bottom:.35em}
 .slide.cvr .muted{margin-top:0}
 </style>
+<style id="n6-add">
+/* egységes kártya: fehér, 1px vonal, 12px sarok */
+.stdc4>div{border-radius:12px}
+.task{background:#fff;border:1px solid var(--line);border-left:4px solid var(--marker);border-radius:12px;padding:.8rem 1.2rem}
+.ga-ex{display:grid;grid-template-columns:auto 1fr 1fr;gap:1rem;margin-top:1rem;align-items:stretch}
+.ga-ex>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.ga-ex .who{display:flex;flex-direction:column;justify-content:center;min-width:8em}
+.ga-ex .who b{font-family:var(--display);font-weight:500;font-size:1.4em}
+.ga-ex small{display:block;color:var(--ink-soft);font-size:var(--t-sm);margin-bottom:.3em}.ga-ex .who small{margin:0}
+.ga-ex code{font-family:inherit} .slide .steps3 code{background:#EEF1FB;border-radius:6px;padding:.05em .4em} .ga-ex code,table.gat code{display:inline-block;background:#EEF1FB;border-radius:6px;padding:.1em .5em;margin:.12em .25em .12em 0;font-size:.85em}
+table.kpi.gat{max-width:none}table.kpi.gat td{padding:.45rem .6rem}table.kpi.gat td:first-child{width:24%;white-space:normal}
+.etg{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:.4rem;margin-top:.6rem;font-size:calc(var(--t-sm)*.88)}
+.etg>div{border-radius:12px;padding:.45em .9em;display:flex;flex-direction:column;justify-content:center;line-height:1.3}
+.etg .eh{font-family:var(--display);font-weight:500;font-size:1.25em;color:#fff;padding:.4em .8em}
+.etg .eh:first-child{background:none}
+.etg .h-see{background:var(--k-see)}.etg .h-think{background:var(--k-think)}.etg .h-do{background:var(--k-do);color:var(--ink)}.etg .h-care{background:var(--k-care)}
+.etg .en{background:#fff;border:1px solid var(--line)}.etg .en b{font-weight:600}.etg .en small{color:var(--ink-soft);font-size:.88em}
+.etg .ec.off{background:rgba(27,31,58,.035)}
+.etg .c-see{background:rgba(74,134,232,.16)}.etg .c-think{background:rgba(62,154,92,.16)}.etg .c-do{background:rgba(241,181,59,.25)}.etg .c-care{background:rgba(213,80,63,.14)}
+.etg .ew{grid-column:2 / -1;background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+.live{margin-top:.9rem}.live .btn{font-size:1.05em}
+.utm{margin:.5rem 0}.utm code{display:inline-block;white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.6rem 1rem;font-size:.9em;word-break:break-all}
+.utm i{font-style:normal;color:var(--ink-soft)}
+.u1{color:#1E4BD8}.u2{color:#2E7D48}.u3{color:#B53A2B}
+table.kpi.utmt{margin:.6rem 0}table.kpi.utmt td{font-size:.92em;padding:.25rem .6rem}
+.slide .steps3 b{font-size:1.05em!important}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.15;margin:0 .15em}
+.fr>span:first-child{border-bottom:2px solid currentColor;padding:0 .35em .05em}
+.fr>span:last-child{padding:.05em .35em 0}
+.eq{margin:.35em 0}.nw{white-space:nowrap}.calc4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:.8rem 0 0}.calc4>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;text-align:center}.calc4 small{display:block;color:var(--ink-soft);margin-bottom:.3em}.calc4 .eq{margin:0;font-size:.82em;white-space:nowrap;color:var(--ink-soft)}.calc4 .res{display:block;font-family:var(--display);font-weight:500;font-size:1.6em!important;line-height:1.1;margin:.1em 0 .3em;color:var(--cobalt)}.whatif h3{margin-bottom:.2em}
+@media (max-width:900px){.calc4{grid-template-columns:1fr 1fr}}.eq .fr{white-space:nowrap}
+.tools{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem;margin-top:.6rem}
+.tools>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;display:flex;flex-direction:column}
+.tools h3{margin-bottom:.3rem}
+.slide .tools p{font-size:var(--t-sm)!important;margin:.15rem 0}
+.tools p.tl{color:var(--ink-soft)}
+.tools p:last-child{margin-top:auto;padding-top:.4rem}
+@media (max-width:1100px){.tools{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.tools{grid-template-columns:1fr 1fr}}
+table.kpi.et td{text-align:center}
+table.kpi.et td:first-child{text-align:left;white-space:normal;width:30%}
+table.kpi.et td small{display:block;color:var(--ink-soft);font-size:.78em;font-weight:400}
+table.kpi.et td.y{color:var(--cobalt);font-weight:600;background:rgba(30,75,216,.06)}
+table.kpi.et td.mu{color:var(--ink-soft);text-align:left}
+</style>
 </head>
 <body>
 
@@ -684,59 +729,16 @@ table.kpi td:first-child{white-space:nowrap}
   </ol>
 </section>
 
-<section class="slide center" data-notes="c3">
-  <p class="kicker">Visszamutatás · az 5. beadandó</p>
-  <h2>Tudjátok, mire költ a márkátok. Most azt nézzük meg, miből derül ki, hogy jó helyre ment.</h2>
-  <p class="lead">Az 5. beadandóban szétosztottátok a 100 pontot a fizetett, a saját és a kiérdemelt között. Ma azt nézzük meg, melyik szám mutatná meg, hogy ez a felosztás működik-e.</p>
-</section>
-
-<section class="slide roomy" data-notes="c4">
-  <p class="kicker">Mit mutat a valóság</p>
-  <div class="triad">
-    <div><h3>Miről szól</h3><p>Hirdetési fiók logikája élőben, GA4 fő mutatói, hibakeresés.</p></div>
-    <div><h3>Kulcsgondolat</h3><p class="quote" style="font-size:1.15em">A szám nem válasz, hanem kérdés.</p></div>
-    <div><h3>Tanulság</h3><p>A diagnózis sorrend kérdése, nem tudásé. Végig kell menni a láncon a megjelenéstől a konverzióig, és megkeresni, hol szakad. Ez a készség többet ér, mint bármelyik platform ismerete, mert a platformok cserélődnek, a lánc nem.</p></div>
-  </div>
-  <div class="c1tem" style="margin-top:1.4rem"><small>A tematikából</small><span>belépés egy-egy hirdetési fiókba (Google Ads, social), a logika és összefüggések megértése</span><span>webanalitika (GA4 fő mutatószámok) és GDPR / jogi vonatkozások</span></div>
-</section>
-
-<section class="slide center" data-notes="e1">
-  <p class="kicker">Egyéni feladat · 3 perc · magadnak</p>
-  <h2>Gondolj egy hirdetésre, amire rákattintottál, de nem vettél semmit. Hol szakadt meg nálad?</h2>
-  <div class="chips" style="justify-content:center"><span>a hirdetésnél</span><span>az oldalra érkezéskor</span><span>útközben az oldalon</span><span>a fizetésnél</span></div>
-  <p class="lead" style="margin-top:1rem">Írd le egy mondatban. Utána néhányat felolvasunk, és megnézzük, melyik állomásra esik.</p>
-</section>
-
-<section class="slide" data-notes="k1">
-  <p class="kicker">Közösen · 3 perc</p>
-  <h2>Egy szám, sok kérdés</h2>
-  <div class="cards2">
-    <div><h3>A márka</h3><div class="bars" style="margin:0">
-      <div><span>ismeri</span><i style="width:80%"></i><b>80%</b></div>
-      <div><span>kipróbálta</span><i style="width:60%"></i><b>60%</b></div>
-      <div><span>elégedett</span><i style="width:20%"></i><b>20%</b></div></div>
-      <details class="rv"><summary>Hol szakad?</summary><p>A kommunikáció működik, sokan ismerik és kipróbálják. A termék nem váltja be, amit vártak tőle.</p></details></div>
-    <div><h3>B márka</h3><div class="bars" style="margin:0">
-      <div><span>ismeri</span><i style="width:40%"></i><b>40%</b></div>
-      <div><span>kipróbálta</span><i style="width:30%"></i><b>30%</b></div>
-      <div class="hi"><span>elégedett</span><i style="width:80%"></i><b>80%</b></div></div>
-      <details class="rv"><summary>Hol szakad?</summary><p>Aki kipróbálta, elégedett. Kevesen tudnak róla: itt a kommunikációnak kell erősebbnek lennie.</p></details></div>
-  </div>
-  <p class="lead" style="margin-top:.9rem">Kinek a dolga megjavítani?</p>
-</section>
-
 <section class="slide" data-notes="k2">
-  <p class="kicker">A mai nap módszere</p>
-  <h2>Négy kérdés, öt állomás</h2>
-  <div class="chips"><span>1. Mit akarunk elérni?</span><span>2. Mi történik?</span><span>3. Miért történik?</span><span>4. Mit tegyünk?</span></div>
-  <div class="flow">
-    <div><b>Megjelenés</b><p>látták-e: megjelenések, elérés</p></div><span>→</span>
-    <div><b>Kattintás</b><p>átjött-e: kattintás, CTR</p></div><span>→</span>
-    <div><b>Érkezés</b><p>ott maradt-e: elköteleződött munkamenet</p></div><span>→</span>
-    <div><b>Haladás</b><p>lépett-e: események, mikrokonverzió</p></div><span>→</span>
-    <div><b>Konverzió</b><p>megtette-e: kulcsesemény, konverziós arány</p></div>
+  <p class="kicker">A mai nap kerete · See-Think-Do-Care</p>
+  <h2>Melyik körben mit mérünk?</h2>
+  <div class="stdc4 tight kc" style="grid-template-rows:auto auto auto auto">
+    <div style="grid-row:span 4" class="c-see"><div class="hd"><b>See</b><small>nincs szándék</small></div><div class="sec"><p class="k">A kérdés</p><p>Látták-e?</p></div><div class="sec"><p class="k">Mit mérünk</p><p>megjelenés, elérés, videómegtekintés</p></div><p class="to">Meta Hirdetéskezelő, Google Ads</p></div>
+    <div style="grid-row:span 4" class="c-think"><div class="hd"><b>Think</b><small>gyenge szándék</small></div><div class="sec"><p class="k">A kérdés</p><p>Érdekelte-e?</p></div><div class="sec"><p class="k">Mit mérünk</p><p>kattintás, CTR, CPC, elköteleződött munkamenet, feliratkozás</p></div><p class="to">hirdetési fiók, Search Console, GA4</p></div>
+    <div style="grid-row:span 4" class="c-do"><div class="hd"><b>Do</b><small>erős szándék</small></div><div class="sec"><p class="k">A kérdés</p><p>Megtette-e?</p></div><div class="sec"><p class="k">Mit mérünk</p><p>konverzió, konverziós arány, konverziónkénti költség</p></div><p class="to">GA4, hirdetési fiók</p></div>
+    <div style="grid-row:span 4" class="c-care"><div class="hd"><b>Care</b><small>már vásárolt</small></div><div class="sec"><p class="k">A kérdés</p><p>Visszajön-e?</p></div><div class="sec"><p class="k">Mit mérünk</p><p>visszatérő felhasználó, ismételt vásárlás</p></div><p class="to">GA4, e-mail</p></div>
   </div>
-  <p class="lead" style="margin-top:1rem">És előtte mindig: mér-e egyáltalán a műszer?</p>
+  <p class="lead" style="margin-top:1rem">És előtte mindig: működik-e egyáltalán a mérés?</p>
 </section>
 
 <section class="slide" data-notes="m1">
@@ -754,8 +756,8 @@ table.kpi td:first-child{white-space:nowrap}
 </section>
 
 <section class="slide" data-notes="m2">
-  <p class="kicker">Mit mikor mérj</p>
-  <h2>Minden szakasznak más a mérőszáma</h2>
+  <p class="kicker">Szakaszonként</p>
+  <h2>Melyik szakaszban mit mérünk</h2>
   <table class="kpi">
     <tr><th>Szakasz</th><th>Kérdés</th><th>Tipikus mutató</th></tr>
     <tr><td><b>Elérés</b></td><td>Látták-e, eljöttek-e?</td><td>egyedi látogatók és követők, közönségarány</td></tr>
@@ -768,7 +770,7 @@ table.kpi td:first-child{white-space:nowrap}
 
 <section class="slide dense" data-notes="m3">
   <p class="kicker">Csatornánként</p>
-  <h2>Mi számít igazán?</h2>
+  <h2>Melyik csatornán mit mérünk</h2>
   <table class="kpi">
     <tr><th>Csatorna</th><th>Ami igazán számít</th><th>Ami csak jól mutat</th></tr>
     <tr><td><b>Keresőhirdetés</b></td><td>konverziós arány, egy konverzió költsége</td><td>megjelenések</td></tr>
@@ -782,23 +784,125 @@ table.kpi td:first-child{white-space:nowrap}
 </section>
 
 <section class="slide" data-notes="m4">
-  <p class="kicker">Hogyan függ össze</p>
-  <h2>Egy lánc, egy számolás</h2>
+  <p class="kicker">Számolás</p>
+  <h2>Mit, hogyan mérünk és számolunk</h2>
   <div class="flow">
     <div><b>10 000</b><p>megjelenés</p></div><span>× 2% CTR →</span>
     <div><b>200</b><p>kattintás</p></div><span>× 3% konverzió →</span>
-    <div><b>6</b><p>vásárlás</p></div>
+    <div><b>6</b><p>vásárlás</p></div><span>ennyiért:</span>
+    <div><b>30 000 Ft</b><p>költség</p></div>
   </div>
+  <div class="calc4">
+    <div><small>CTR</small><b class="res">2%</b><p class="eq"><span class="fr"><span>kattintás</span><span>megjelenés</span></span> = <span class="fr"><span>200</span><span>10 000</span></span></p></div>
+    <div><small>Konverziós arány</small><b class="res">3%</b><p class="eq"><span class="fr"><span>vásárlás</span><span>kattintás</span></span> = <span class="fr"><span>6</span><span>200</span></span></p></div>
+    <div><small>CPC, egy kattintás ára</small><b class="res">150 Ft</b><p class="eq"><span class="fr"><span>költség</span><span>kattintás</span></span> = <span class="fr"><span>30 000</span><span>200</span></span></p></div>
+    <div><small>CPA, egy vásárlás ára</small><b class="res">5 000 Ft</b><p class="eq"><span class="fr"><span>költség</span><span>vásárlás</span></span> = <span class="fr"><span>30 000</span><span>6</span></span></p></div>
+  </div>
+  <div class="cards2 whatif">
+    <div><h3>Ha a CTR 4% lesz</h3><details class="rv"><summary>Mi történik?</summary><p>10 000 × 0,04 = 400 kattintás, 400 × 0,03 = 12 vásárlás</p><p class="eq">CPA = <span class="fr"><span>30 000</span><span>12</span></span> = <span class="nw">2 500 Ft</span></p><p>Ezt a hirdetés javítja.</p></details></div>
+    <div><h3>Ha a konverzió 6% lesz</h3><details class="rv"><summary>Mi történik?</summary><p>10 000 × 0,02 = 200 kattintás, 200 × 0,06 = 12 vásárlás</p><p class="eq">CPA = <span class="fr"><span>30 000</span><span>12</span></span> = <span class="nw">2 500 Ft</span></p><p>Ezt az oldal javítja, a kattintásért nem fizetsz többet.</p></details></div>
+  </div>
+</section>
+
+<section class="slide" data-notes="et">
+  <p class="kicker">Eszköztérkép · See-Think-Do-Care</p>
+  <h2>Melyik eszköz melyik körben lát?</h2>
+  <div class="etg">
+    <div class="eh"></div><div class="eh h-see">See</div><div class="eh h-think">Think</div><div class="eh h-do">Do</div><div class="eh h-care">Care</div>
+    <div class="en"><b>Google Ads, Meta</b><small>a saját hirdetéseid</small></div><div class="ec on c-see">megjelenés, elérés</div><div class="ec on c-think">kattintás, CTR</div><div class="ec on c-do">konverzió (ha van mérés)</div><div class="ec off"></div>
+    <div class="en"><b>Search Console</b><small>a Google organikus találatai</small></div><div class="ec off"></div><div class="ec on c-think">„hogyan, melyik” keresések</div><div class="ec on c-do">márkanév keresése</div><div class="ec off"></div>
+    <div class="en"><b>GA4</b><small>a weboldalad</small></div><div class="ec off"></div><div class="ec on c-think">elköteleződés, feliratkozás</div><div class="ec on c-do">kulcsesemény, vásárlás</div><div class="ec on c-care">visszatérő felhasználó</div>
+    <div class="en"><b>Google-címke, Meta pixel</b><small>a mérés az oldalon</small></div><div class="ew">Ezek küldik az adatot a GA4-nek és a hirdetési fiókoknak, ha a látogató hozzájárult.</div>
+  </div>
+  <p class="lead" style="margin-top:.8rem">Egyik eszköz sem látja mind a négy kört. Ezért kell tudni, melyik kérdéssel melyikhez menj.</p>
+</section>
+
+<section class="slide" data-notes="g0">
+  <p class="kicker">GA4 · az alapok 1.</p>
+  <h2>Mi kell ahhoz, hogy mérni tudjunk?</h2>
+  <div class="cards4">
+    <div><h3>1. Weboldal</h3><p>Amit mérni akarsz: a márka oldala vagy webshopja.</p></div>
+    <div><h3>2. GA4-fiók</h3><p>Ingyenes, egy Google-fiókkal hozod létre. Kapsz hozzá egy mérési azonosítót: <code>G-XXXXXXX</code></p></div>
+    <div><h3>3. Mérőkód</h3><p>Rövid kódrészlet az azonosítóval, amit beillesztenek a weboldalba. Ez küldi az adatot a GA4-nek.</p></div>
+    <div><h3>4. Riportok</h3><p>Innentől a látogatások megjelennek a GA4-ben. A korábbi időszakot nem pótolja.</p></div>
+  </div>
+  <p class="lead" style="margin-top:1.2rem">A legtöbb webshopmotorban és weboldal-építőben a mérőkódot nem kell kézzel beírni: elég megadni a mérési azonosítót.</p>
+</section>
+
+<section class="slide" data-notes="k6">
+  <p class="kicker">GA4 · az alapok 2.</p>
+  <h2>Alapfogalmak</h2>
   <div class="cards3">
-    <div><h3>Költség: 30 000 Ft</h3><p>CPC = 30 000 / 200 = 150 Ft<br>CPA = 30 000 / 6 = 5 000 Ft</p></div>
-    <div><h3>Ha a CTR 4% lesz</h3><details class="rv"><summary>Mi történik?</summary><p>400 kattintás, 12 vásárlás, a CPA 2 500 Ft. Ezt a hirdetés javítja.</p></details></div>
-    <div><h3>Ha a konverzió 6% lesz</h3><details class="rv"><summary>Mi történik?</summary><p>200 kattintás, 12 vásárlás, a CPA ugyanúgy 2 500 Ft. Ezt az oldal javítja, és a kattintásért nem fizetsz többet.</p></details></div>
+    <div><h3>Felhasználó</h3><p>Egy látogató. Pontosabban egy böngésző vagy telefon, amiről az oldalt megnyitották.</p></div>
+    <div><h3>Munkamenet</h3><p>Egy látogatás. Ha valaki holnap visszajön, az már új munkamenet.</p></div>
+    <div><h3>Esemény</h3><p>Bármi, amit a látogató az oldalon csinál: megnéz egy oldalt, görget, kattint, elküld egy űrlapot, vásárol.</p></div>
   </div>
-  <p class="small muted" style="margin-top:.7rem">Szemléltető számok.</p>
+  <div class="ga-ex">
+    <div class="who"><b>Anna</b><small>1 felhasználó</small></div>
+    <div class="ses"><small>kedd este · 1. látogatás</small><p><code>megnéz egy oldalt</code><code>megnéz még egyet</code><code>görget</code></p></div>
+    <div class="ses"><small>péntek délután · 2. látogatás</small><p><code>megnéz egy oldalt</code><code>elküldi az űrlapot</code></p></div>
+  </div>
+  <p class="lead" style="margin-top:.8rem">1 felhasználó, 2 munkamenet, 5 esemény.</p>
+</section>
+
+<section class="slide" data-notes="k6c">
+  <p class="kicker">GA4 · az alapok 3.</p>
+  <h2>Mit látsz a riportokban?</h2>
+  <table class="kpi gat">
+    <tr><th>Amit a GA4 mutat</th><th>Mit jelent</th></tr>
+    <tr><td><b>Felhasználók</b></td><td>hány látogató járt az oldalon</td></tr>
+    <tr><td><b>Munkamenetek</b></td><td>hány látogatás volt összesen</td></tr>
+    <tr><td><b>Forrás</b></td><td>honnan jöttek: Google-keresésből, Facebook-hirdetésből, hírlevélből</td></tr>
+    <tr><td><b>Elköteleződés</b></td><td>foglalkoztak-e az oldallal: legalább 10 másodpercet töltöttek ott, vagy legalább 2 oldalt megnéztek</td></tr>
+    <tr><td><b>Kulcsesemény</b></td><td>megtörtént-e, ami neked fontos: vásárlás, ajánlatkérés, feliratkozás. Ezt neked kell megjelölni.</td></tr>
+  </table>
+</section>
+
+<section class="slide" data-notes="ga">
+  <p class="kicker">Think · Do · Care · élőben</p>
+  <h2>GA4: négy riport</h2>
+  <div class="cards4">
+    <div><h3>Forgalomszerzés</h3><p>Honnan jöttek: forrás, médium, kampány.</p></div>
+    <div><h3>Oldalak és képernyők</h3><p>Hova érkeztek, mit néztek meg.</p></div>
+    <div><h3>Kulcsesemények</h3><p>Mi történt, ami az üzletnek számít.</p></div>
+    <div><h3>Tölcsérfelfedezés</h3><p>Lépésenként hányan jutnak tovább.</p></div>
+  </div>
+  <p class="live"><a class="btn go" href="https://analytics.google.com/analytics/web/#/a54516992p213025502/reports/reportinghub" target="_blank" rel="noopener">GA4 demófiók megnyitása →</a></p>
+  <p class="small muted">A Google nyilvános demófiókja, a Google Merchandise Store webshop adataival.</p>
+</section>
+
+<section class="slide dense" data-notes="k7">
+  <p class="kicker">Do · UTM</p>
+  <h2 style="max-width:none">Mi az UTM-paraméter, és hogyan készül?</h2>
+  <p class="lead" style="max-width:none">Címke a link végén. Ebből tudja a GA4, melyik hirdetésből, posztból vagy hírlevélből jött a látogató.</p>
+  <p class="utm"><code>pelda.hu/akcio<i>?</i><b class="u1">utm_source=facebook</b><i>&amp;</i><b class="u2">utm_medium=paid_social</b><i>&amp;</i><b class="u3">utm_campaign=oszi_akcio</b></code></p>
+  <table class="kpi utmt">
+    <tr><th>Paraméter</th><th>Mit mond meg</th><th>Példa</th></tr>
+    <tr><td><b class="u1">utm_source</b></td><td>honnan jött</td><td>facebook, google, hirlevel</td></tr>
+    <tr><td><b class="u2">utm_medium</b></td><td>milyen típusú forgalom</td><td>paid_social, cpc, email</td></tr>
+    <tr><td><b class="u3">utm_campaign</b></td><td>melyik kampány</td><td>oszi_akcio</td></tr>
+    <tr><td>utm_content</td><td>melyik hirdetés (nem kötelező)</td><td>video_a, kep_b</td></tr>
+  </table>
+  <div class="cards4">
+    <div><h3>1. Nyisd meg</h3><p>a Kampány-URL-készítőt</p></div>
+    <div><h3>2. Írd be</h3><p>az oldal címét és a három értéket: kisbetűvel, ékezet és szóköz nélkül</p></div>
+    <div><h3>3. Másold ki</h3><p>a kész linket, ez megy a hirdetésbe</p></div>
+    <div><h3>4. Ellenőrizd</h3><p>a GA4 Forgalomszerzés riportjában</p></div>
+  </div>
+  <p class="live"><a class="btn go" href="https://ga-dev-tools.google/campaign-url-builder/" target="_blank" rel="noopener">Kampány-URL-készítő megnyitása →</a></p>
+</section>
+
+<section class="slide" data-notes="k7b">
+  <p class="kicker">Do · hibakeresés</p>
+  <h2>Hol esik ki a látogató?</h2>
+  <div class="cards2">
+    <div><h3>Négy gyakori ok</h3><ul><li>lassú betöltés</li><li>homályos üzenet</li><li>magas szállítási díj</li><li>kártyahiba</li></ul></div>
+    <div><h3>Hol történik</h3><p>Lassú betöltés: érkezéskor. Homályos üzenet: az oldalon. Szállítási díj és kártyahiba: a fizetésnél.</p><p style="margin-top:.5rem">A GA4 tölcsérében lépésenként látszik, hányan jutnak tovább.</p></div>
+  </div>
 </section>
 
 <section class="slide dense" data-notes="k3">
-  <p class="kicker">1–2. állomás · Megjelenés, kattintás</p>
+  <p class="kicker">See · Think · a hirdetési fiók</p>
   <h2>A Google Ads fiók felépítése</h2>
   <div class="cards4">
     <div><h3>Fiók</h3><ul><li>számlázás, hozzáférések</li><li>konverziókövetés: Google-címke az oldalon</li></ul></div>
@@ -809,8 +913,15 @@ table.kpi td:first-child{white-space:nowrap}
   <p class="lead" style="margin-top:.9rem">Egy hirdetéscsoport, egy téma: amire keresnek, arra válaszol a hirdetés és az oldal is.</p>
 </section>
 
+<section class="slide" data-notes="k3s">
+  <p class="kicker">Google Ads · lépésről lépésre</p>
+  <h2>Keresési kampány létrehozása</h2>
+  <div class="cards3"><div><h3>1. Új kampány</h3><p>A fiókban: Létrehozás, majd Kampány.</p></div><div><h3>2. Cél és típus</h3><p>Mit akarsz elérni, például webhelyforgalom. Típus: Keresés.</p></div><div><h3>3. Ajánlattétel</h3><p>Mire optimalizáljon a rendszer: kattintásra vagy konverzióra.</p></div><div><h3>4. Hol és kinek</h3><p>Ország vagy város, és a nyelv.</p></div><div><h3>5. Kulcsszavak és hirdetés</h3><p>Mire keresnek az emberek, és mit látnak: címsorok, leírás, cél-URL.</p></div><div><h3>6. Költségkeret</h3><p>Napi összeg, áttekintés, közzététel. Mi nem tesszük közzé.</p></div></div>
+  <p class="live"><a class="btn go" href="https://ads.google.com/aw/campaigns?ocid=8683007211" target="_blank" rel="noopener">Google Ads mintafiók megnyitása →</a></p>
+</section>
+
 <section class="slide dense" data-notes="k3b">
-  <p class="kicker">1–2. állomás · Megjelenés, kattintás</p>
+  <p class="kicker">See · Think · a hirdetési fiók</p>
   <h2>A Meta-hirdetés felépítése</h2>
   <div class="cards4">
     <div><h3>Hirdetési fiók</h3><ul><li>fizetés, hozzáférések</li><li>a Facebook-oldal és az Instagram-fiók összekötése</li><li>mérés: Meta pixel és Conversions API</li></ul></div>
@@ -821,22 +932,29 @@ table.kpi td:first-child{white-space:nowrap}
   <p class="lead" style="margin-top:.9rem">A Google-ban a keresés mondja meg, kinek mutatod. A Metán a közönséget neked kell kijelölni.</p>
 </section>
 
+<section class="slide" data-notes="k3bs">
+  <p class="kicker">Meta · lépésről lépésre</p>
+  <h2>Meta-hirdetés létrehozása</h2>
+  <div class="cards3"><div><h3>1. Új kampány</h3><p>A Hirdetéskezelőben: Létrehozás.</p></div><div><h3>2. Cél</h3><p>Mit akarsz elérni: ismertség, forgalom, érdeklődők vagy értékesítés.</p></div><div><h3>3. Közönség</h3><p>Kinek mutatod: hely, életkor, érdeklődés.</p></div><div><h3>4. Elhelyezés és keret</h3><p>Hol jelenjen meg, mennyi a napi keret, mettől meddig fut.</p></div><div><h3>5. Hirdetés</h3><p>Kép vagy videó, szöveg, címsor, gomb és a cél-URL, benne UTM.</p></div><div><h3>6. Áttekintés</h3><p>Ellenőrzés, közzététel. Mi piszkozatként hagyjuk.</p></div></div>
+  <p class="live"><a class="btn go" href="https://adsmanager.facebook.com/" target="_blank" rel="noopener">Meta Hirdetéskezelő megnyitása →</a></p>
+</section>
+
 <section class="slide" data-notes="k4">
-  <p class="kicker">A fiók oszlopai · közösen</p>
-  <h2>Melyik oszlop melyik állomás?</h2>
+  <p class="kicker">A fiók oszlopai</p>
+  <h2>Mit jelentenek a fiók oszlopai?</h2>
   <div class="cards3">
-    <div><h3>Megjelenések</h3><details class="rv"><summary>Állomás</summary><p>Megjelenés.</p></details></div>
-    <div><h3>Kattintások, CTR</h3><details class="rv"><summary>Állomás</summary><p>Kattintás: a kattintások és a megjelenések aránya.</p></details></div>
-    <div><h3>Átlagos CPC</h3><details class="rv"><summary>Állomás</summary><p>Kattintás: mennyibe került egy átjövő ember.</p></details></div>
-    <div><h3>Konverziók</h3><details class="rv"><summary>Állomás</summary><p>Konverzió, ha a mérés be van állítva.</p></details></div>
-    <div><h3>Konverziónkénti költség</h3><details class="rv"><summary>Állomás</summary><p>Konverzió: mennyibe került egy eredmény.</p></details></div>
-    <div><h3>Ami nincs a fiókban</h3><details class="rv"><summary>Állomás</summary><p>Érkezés és haladás: azt a weboldal mérése (GA4) látja.</p></details></div>
+    <div><h3>Megjelenések</h3><p>Hányszor látták a hirdetést.</p></div>
+    <div><h3>Kattintások, CTR</h3><p>Hányan kattintottak rá. A CTR: 100 megjelenésből hány lett kattintás.</p></div>
+    <div><h3>Átlagos CPC</h3><p>Átlagosan ennyit fizettél egy kattintásért.</p></div>
+    <div><h3>Konverziók</h3><p>Hányan csinálták meg, amit akartál: vásárlás, feliratkozás. Csak ha a mérés be van állítva.</p></div>
+    <div><h3>Konverziónkénti költség</h3><p>Ennyibe került egy ilyen eredmény.</p></div>
+    <div><h3>Ami nincs a fiókban</h3><p>Mit csinált az ember az oldalon a kattintás után. Ezt a GA4 látja.</p></div>
   </div>
 </section>
 
 <section class="slide" data-notes="k5">
-  <p class="kicker">2–3. állomás · Kattintás, érkezés</p>
-  <h2>Kié a hiba?</h2>
+  <p class="kicker">Think · kattintás és érkezés</p>
+  <h2>Hirdetés vagy weboldal: hol a hiba?</h2>
   <div class="flow">
     <div><b>Megjelenés</b></div><span>→</span><div><b>Kattintás</b></div><span>→</span><div><b>Látogatás</b></div><span>→</span><div><b>Lead</b></div><span>→</span><div><b>Eladás</b></div>
   </div>
@@ -847,112 +965,95 @@ table.kpi td:first-child{white-space:nowrap}
   <div class="qt2">„an ad could be effective in generating click-throughs or traffic, but not achieve the outcome required on the website”<small>Chaffey, Ellis-Chadwick</small></div>
 </section>
 
-<section class="slide" data-notes="k6">
-  <p class="kicker">3–4. állomás · GA4</p>
-  <h2>Minden esemény</h2>
+<section class="slide" data-notes="sc">
+  <p class="kicker">Think · Do · organikus keresés</p>
+  <h2>Search Console: mi történik a keresőben</h2>
   <div class="cards2">
-    <div><h3>Az oldalmegtekintés is esemény</h3><div class="chips"><span>page_view</span><span>scroll (90%)</span><span>click (kimenő link)</span><span>form_start</span><span>form_submit</span></div><p style="margin-top:.6rem">Egy munkamenet 30 perc tétlenségig tart.</p></div>
-    <div><h3>Elköteleződött munkamenet</h3><p>Legalább 10 másodperc, vagy egy kulcsesemény, vagy legalább két oldal. A visszafordulási arány ennek az ellentettje: a nem elköteleződött munkamenetek aránya.</p></div>
+    <div><h3>Amit mutat</h3><ul><li>megjelenés: hányszor láttak a Google találatai között</li><li>kattintás és CTR</li><li>átlagos pozíció</li><li>bontva: keresőkifejezés, oldal, ország, eszköz</li><li>indexelés: mely oldalaidat ismeri a Google</li></ul></div>
+    <div><h3>Miben más, mint a GA4?</h3><p>A Search Console azt látja, ami a keresőben történik, mielőtt valaki az oldaladra ér. A GA4 azt, ami az oldalon történik. Az egyik a kattintásig lát, a másik a kattintástól.</p></div>
   </div>
-  <p class="lead" style="margin-top:1rem">Ugyanaz a szó, más szám: tudni kell, melyik rendszer mit ért alatta.</p>
-</section>
-
-<section class="slide" data-notes="k7">
-  <p class="kicker">2–5. állomás</p>
-  <h2>Honnan jött, és hol esik ki?</h2>
-  <div class="cards2">
-    <div><h3>UTM: a híd a hirdetés és az oldal között</h3><p><code>?utm_source=facebook&amp;utm_medium=paid_social&amp;utm_campaign=oszi_akcio</code></p><p style="margin-top:.5rem">Ha hiányzik, a GA4 nem tudja, melyik kampány hozta a látogatót.</p></div>
-    <div><h3>Melyik állomáson esik ki?</h3><ul><li>lassú betöltés</li><li>homályos üzenet</li><li>magas szállítási díj</li><li>kártyahiba</li></ul>
-      <details class="rv"><summary>Megoldás</summary><p>Érkezés, érkezés vagy haladás, konverzió, konverzió. Tölcsérben lépésenként látszik, hányan jutnak tovább.</p></details></div>
-  </div>
+  <p class="lead" style="margin-top:.8rem">Ingyenes, és csak a saját oldaladhoz férsz hozzá: a versenytársét nem látod.</p>
+  <p class="live"><a class="btn go" href="https://search.google.com/search-console" target="_blank" rel="noopener">Search Console megnyitása →</a></p>
 </section>
 
 <section class="slide" data-notes="k8">
-  <p class="kicker">Műszer · amikor a szám téved</p>
-  <h2>Négy ember a szám mögött</h2>
+  <p class="kicker">Mérés · amikor a szám téved</p>
+  <h2>Hol csúszhat hiba a mérésbe?</h2>
   <div class="flow">
     <div><b>Aki a terméket tervezte</b></div><span>→</span><div><b>Aki telepítette</b></div><span>→</span><div><b>Aki beállította</b></div><span>→</span><div><b>Aki a riportból dönt</b></div>
   </div>
-  <div class="qt2">„So the product may be perfect but the set-up may be wrong.”<small>Kingsnorth: az első hibakeresési lépés a műszer, nem a kampány</small></div>
+  <div class="qt2">„So the product may be perfect but the set-up may be wrong.”<small>Kingsnorth: az első hibakeresési lépés a mérés, nem a kampány</small></div>
   <div class="cards2">
-    <div><h3>A platform cserélődik</h3><p>A minőségi mutató 2016-ban a hirdetési rangsor kulcsa volt. Jelenleg a Google szerint diagnosztikai eszköz, nem bemenete az aukciónak.</p></div>
-    <div><h3>A lánc nem</h3><p>A GA4-ből 2023 novemberében kikerült a legtöbb attribúciós modell. A megjelenéstől a konverzióig tartó lánc ugyanaz maradt.</p></div>
+    <div><h3>Példa: minőségi mutató</h3><p>A minőségi mutató 2016-ban a hirdetési rangsor kulcsa volt. Jelenleg a Google szerint diagnosztikai eszköz, nem bemenete az aukciónak.</p></div>
+    <div><h3>Példa: attribúciós modellek</h3><p>A GA4-ből 2023 novemberében kikerült a legtöbb attribúciós modell. Az alapmutatók (megjelenés, kattintás, konverzió) ugyanazok maradtak.</p></div>
   </div>
 </section>
 
 <section class="slide" data-notes="k9">
-  <p class="kicker">Műszer · GDPR</p>
-  <h2>Ami a sávon múlik</h2>
+  <p class="kicker">Mérés · GDPR</p>
+  <h2>Sütisáv és hozzájárulás</h2>
   <div class="cards3">
     <div><h3>Előzetes hozzájárulás</h3><p>A látogató eszközén tárolt információhoz előzetes hozzájárulás kell, kivéve, ami feltétlenül szükséges.</p></div>
-    <div><h3>Ugyanolyan könnyen</h3><p>A hozzájárulást ugyanolyan egyszerű legyen visszavonni, mint megadni. Előre bejelölt négyzet nem hozzájárulás.</p></div>
+    <div><h3>Visszavonás</h3><p>A hozzájárulást ugyanolyan egyszerű legyen visszavonni, mint megadni. Előre bejelölt négyzet nem hozzájárulás.</p></div>
     <div><h3>Amit a mérés lát</h3><p>Amit a látogató elutasít, azt a mérés nem, vagy csak modellezve látja.</p></div>
   </div>
   <div class="task" style="margin-top:1rem;max-width:none"><b>Élőben.</b> Chrome, F12, Network fül, szűrés: <code>collect</code>. Elindul-e mérőkérés, mielőtt a sávon döntöttél?</div>
 </section>
 
-<section class="slide dense" data-notes="b1">
-  <p class="kicker">Bemutató · élőben · közösen</p>
-  <h2>Tunki-Tunki: a lánc kívülről</h2>
-  <div class="grid3 wzgrid">
-    <div class="card"><p class="small muted">1. Megjelenés és kattintás</p><p><a class="klink" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=HU&amp;q=tunki%20tunki&amp;search_type=keyword_unordered" target="_blank" rel="noopener">Meta hirdetéstár</a></p></div>
-    <div class="card"><p class="small muted">1. Megjelenés és kattintás</p><p><a class="klink" href="https://adstransparency.google.com/?region=HU&amp;domain=tunkitunki.hu" target="_blank" rel="noopener">Google Átláthatósági Központ</a></p></div>
-    <div class="card"><p class="small muted">1. Ha nincs hirdetés</p><p><a class="klink" href="https://www.google.com/search?q=tunki+tunki" target="_blank" rel="noopener">Keresés a márkanévre</a></p></div>
-    <div class="card"><p class="small muted">2–3. Érkezés, konverzió, műszer</p><p><a class="klink" href="https://tunkitunki.hu/" target="_blank" rel="noopener">Weboldal</a></p></div>
-  </div>
-  <div class="task" style="margin-top:.9em;max-width:none"><b>Amit közösen megnézünk:</b> mit ígér, és hova visz · van-e a link végén utm_ · azt kapod-e az oldalon, amit ígért · mi a fő cselekvés, és hány lépés odáig · van-e sütisáv, és ugyanolyan könnyű-e elutasítani, mint elfogadni.</div>
+<section class="slide dense" data-notes="t1">
+  <p class="kicker">Eszköztár · 1. rész · élőben</p>
+  <h2>Eszközök a hirdetésekhez</h2>
+  <div class="tools"><div><h3>Google Ads</h3><p>A Google keresőhirdetései, Display, YouTube és Performance Max egy fiókban.</p><p class="tl">Élőben: kampány, hirdetéscsoport, kulcsszavak, az oszlopok</p><p><a class="klink" href="https://ads.google.com/" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Meta Hirdetéskezelő</h3><p>Facebook- és Instagram-hirdetések: kampány, hirdetéskészlet, hirdetés.</p><p class="tl">Élőben: cél, közönség, elhelyezés, eredmények</p><p><a class="klink" href="https://adsmanager.facebook.com/" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Meta hirdetéstár</h3><p>Bármelyik márka futó hirdetései, belépés nélkül.</p><p class="tl">Élőben: egy márka hirdetései, mióta futnak</p><p><a class="klink" href="https://www.facebook.com/ads/library/?country=HU" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Google Átláthatósági Központ</h3><p>Bármelyik hirdető Google-hirdetései: kereső, YouTube, Display.</p><p class="tl">Élőben: egy márka hirdetései formátum szerint</p><p><a class="klink" href="https://adstransparency.google.com/?region=HU" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Kampány-URL-készítő</h3><p>UTM-es linket rak össze, hogy a GA4 lássa, melyik kampány hozta a látogatót.</p><p class="tl">Élőben: egy link utm_source, utm_medium, utm_campaign résszel</p><p><a class="klink" href="https://ga-dev-tools.google/campaign-url-builder/" target="_blank" rel="noopener">Megnyitás →</a></p></div></div>
 </section>
 
-<section class="slide" data-notes="g1">
-  <p class="kicker">A hatodik beadandó · csoportmunka · 90 perc · laptop kell</p>
-  <h2>Hol szakadhat a márkátok lánca?</h2>
-  <p class="lead">A márka fiókjába és GA4-ébe nem láttok bele. Azt írjátok le, amit kívülről látni, a hirdetéstől a vásárlásig.</p>
-  <div class="task lev-task" style="max-width:none"><ol>
-    <li><b>Megjelenés és kattintás, 20 perc:</b> fut most hirdetése? Mit ígér, hova visz, és van-e a link végén utm_?</li>
-    <li><b>Érkezés és konverzió, 20 perc:</b> azt kapja-e az ember az oldalon, amit a hirdetés ígért? Mi a fő cselekvés, és hány lépés odáig?</li>
-    <li><b>A műszer, 15 perc:</b> van-e sütisáv, és ugyanolyan könnyű-e elutasítani, mint elfogadni?</li>
-    <li><b>Hibakeresés, 35 perc:</b> ha nem jönnek a vásárlások, milyen sorrendben keresnétek a hibát? És a mondat.</li>
-  </ol></div>
-  <p class="lev-go" style="margin-top:1.2em"><a class="btn go" href="app.html?ep=ep6&amp;v=leadas" target="_blank">Leadás megnyitása →</a></p>
+<section class="slide dense" data-notes="t2">
+  <p class="kicker">Eszköztár · 2. rész · élőben</p>
+  <h2>Eszközök a weboldalhoz és a méréshez</h2>
+  <div class="tools"><div><h3>Google Analytics 4</h3><p>Mi történik az oldalon: honnan jöttek, mit néztek, mit csináltak.</p><p class="tl">Élőben: a demófiók négy riportja</p><p><a class="klink" href="https://analytics.google.com/analytics/web/#/a54516992p213025502/reports/reportinghub" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Search Console</h3><p>Mi történik a Google keresőben az oldalad körül: megjelenés, kattintás, pozíció.</p><p class="tl">Élőben: keresőkifejezések és oldalak</p><p><a class="klink" href="https://search.google.com/search-console" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Tag Assistant</h3><p>Megmutatja, milyen Google-címkék futnak egy oldalon, és mit küldenek.</p><p class="tl">Élőben: egy oldal címkéi, kattintás közben</p><p><a class="klink" href="https://tagassistant.google.com/" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Meta Pixel Helper</h3><p>Chrome-bővítmény: van-e Meta pixel az oldalon, és milyen eseményt küld.</p><p class="tl">Élőben: a pixel egy webshopban</p><p><a class="klink" href="https://chromewebstore.google.com/search/Meta%20Pixel%20Helper" target="_blank" rel="noopener">Megnyitás →</a></p></div><div><h3>Microsoft Clarity</h3><p>Ingyenes hőtérkép és munkamenet-felvétel: hol kattintanak, meddig görgetnek.</p><p class="tl">Élőben: egy hőtérkép és egy felvétel</p><p><a class="klink" href="https://clarity.microsoft.com/" target="_blank" rel="noopener">Megnyitás →</a></p></div></div>
+  <p class="small muted" style="margin-top:.6rem">És ami mindig kéznél van: a Chrome DevTools (F12), Network fül, a mérőkérésekhez.</p>
 </section>
 
 <section class="slide center" data-notes="g2">
   <p class="kicker">Zárás</p>
-  <h2>A platformok cserélődnek, a lánc nem.</h2>
+  <h2>Legközelebb: 2026. december 7.</h2>
   <hr class="rule">
-  <p class="lead">Legközelebb, 2026. december 7-én: kikkel csináljuk?</p>
+  <p class="lead">7. alkalom: Hogyan dolgozik egy marketinges</p>
 </section>
 
 </main>
 
 
 
-<div class="hint">← → lapozás · szóköz: következő dia · N: jegyzet · F: teljes képernyő · J: javító mód · <span id="ver">v1.0 · 2026. november 9.</span></div>
+<div class="hint">← → lapozás · szóköz: következő dia · N: jegyzet · F: teljes képernyő · J: javító mód · <span id="ver">v1.21 · 2026. november 22.</span></div>
 <div class="pager"><a class="home" href="index.html" title="Vissza a kezdőoldalra">⌂ Kezdőlap</a><button data-open="notes">Jegyzet</button><button id="pos" aria-label="Ugrás diára">1 / 35</button><div class="jump" id="jump"></div><button data-nav="-1" aria-label="Előző">‹</button><button data-nav="1" aria-label="Következő">›</button></div>
 
 <!-- Jegyzetek diánként. N billentyű vagy a Jegyzet gomb. -->
 <aside class="notes" id="notes" aria-label="Jegyzet">
 <div data-n="c1"><h4>Címlap</h4><p class="src top">Forrás: oktató; a hivatalos tematika</p><div class="hj"><h5>Jegyzet</h5><p>A 6. alkalom: miből tudjuk meg, hogy működött. A tematika két pontja szó szerint a dián.</p></div></div>
 <div data-n="c2"><h4>Az öt lépés, ma a hatodik alkalom</h4><p class="src top">Forrás: oktató; Kotler, Keller: Marketing Management, 17. fejezet (a kommunikáció makromodellje)</p><div class="hj"><h5>Jegyzet</h5><p>Ma az ötödik lépésnél vagyunk: honnan tudjuk, hogy eljutott. Ez a visszacsatolás. Nélküle a többi négy lépés csak feltevés marad.</p></div></div>
-<div data-n="c3"><h4>Visszamutatás · az 5. beadandó</h4><p class="src top">Forrás: oktató; a hallgatók 5. beadandója</p><div class="hj"><h5>Jegyzet</h5><p>Az 5. beadandó egy feltevés volt arról, mire költ a márka. A mai kérdés: miből tudná meg a márka, hogy jól költ.</p></div></div>
-<div data-n="c4"><h4>Mit mutat a valóság · Miről szól · Kulcsgondolat · Tanulság</h4><p class="src top">Forrás: oktató</p><div class="hj"><h5>Jegyzet</h5><p>A kulcsgondolat legtisztább könyvbeli párja Kingsnorth „So what?” kérdése: minden számra megkérdezed, és akkor mi következik belőle.</p></div></div>
-<div data-n="e1"><h4>Egyéni feladat · Hol szakadt meg nálad?</h4><p class="src top">Forrás: oktató</p><div class="hj"><h5>Jegyzet</h5><p>Ez a mai nap első, saját bizonyítéka. Mindenki tudja, hol szakadt meg nála a lánc. A márka viszont csak akkor tudja, ha méri.</p></div></div>
-<div data-n="k1"><h4>Egy szám, sok kérdés</h4><p class="src top">Forrás: Kotler, Keller: Marketing Management, 17. fejezet, 17.5 ábra</p><div class="hj"><h5>Jegyzet</h5><p>A számok Kotler 17.5 ábrájáról valók. Az A márkáról Kotler: a kommunikációs program jól teremt ismertséget, de a termék nem váltja be a vevők várakozását. A B márkánál fordított a helyzet: aki kipróbálta, elégedett, a kommunikáció gyenge.</p><p>A kérdés a végén: kinek a dolga megjavítani? Az A márkánál a terméké, a B-nél a kommunikációé. Ugyanaz a szám más embert hív.</p></div></div>
-<div data-n="k2"><h4>Négy kérdés, öt állomás</h4><p class="src top">Forrás: Chaffey, Ellis-Chadwick: Digital Marketing, 10. fejezet, 10.2 ábra; Kotler, Keller: 4. fejezet; Walker, Mullins: 13. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>Chaffey négy mérési kérdése sorrendben: mit akarunk elérni, mi történik, miért történik, mit tegyünk. Kotlernél Farris a pilótához hasonlítja a marketingest: tudni kell, mikor melyik műszerre figyelj.</p><p>Walker és Mullins: ha nem érjük el a célt, meg kell keresni, hol van az ok: a környezetben, a stratégiában, a tervben vagy a végrehajtásban.</p><p>Az öt állomás az oktató láncából jön (a megjelenéstől a konverzióig). A műszer külön kérdése (mér-e egyáltalán) az oktató következtetése.</p></div></div>
+<div data-n="k2"><h4>Melyik körben mit mérünk?</h4><p class="src top">Forrás: Avinash Kaushik: See-Think-Do-Care (a 2. alkalom kerete); a mutatók és az eszközök összerendelése az oktató összefoglalása</p><div class="hj"><h5>Jegyzet</h5><p>A 2. alkalmon a négy kört a szándék szerint néztük: hol éred el az embert, és mit mondasz neki. Ma ugyanehhez a négy körhöz a számokat tesszük oda: melyik körben melyik mutató mondja meg, hogy működött-e.</p><p>See: még nem keres, itt azt mérjük, látta-e. Think: érdeklődik, itt azt, hogy átjött-e és ott maradt-e. Do: dönteni akar, itt a konverziót és az árát. Care: már vásárolt, itt a visszatérést.</p><p>A mérés külön kérdése (működik-e egyáltalán) minden kör előtt áll. Kotlernél Farris a pilótához hasonlítja a marketingest: tudni kell, mikor melyik műszerre figyelj.</p></div></div>
 <div data-n="m1"><h4>Mutató, KPI, cél</h4><p class="src top">Forrás: Kingsnorth: Digital Marketing Strategy, 14. fejezet; Chaffey, Ellis-Chadwick: Digital Marketing, 1. fejezet (1.10 ábra) és 10. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>A KPI (kulcs teljesítménymutató) nem bármelyik szám, hanem az a néhány, ami a célt méri. Minden más támogató mutató: segít megérteni, miért mozdult a KPI. Kingsnorth kérdése minden számra: „So what?” Ha egy számra nincs jó válasz, az hiúsági mutató.</p><p>A nyelviskola példája szemléltető, nem valós adat. A szétválasztás (cél, KPI, támogató mutató) az oktató összefoglalása.</p></div></div>
-<div data-n="m2"><h4>Minden szakasznak más a mérőszáma</h4><p class="src top">Forrás: Chaffey, Ellis-Chadwick: Digital Marketing, 1. fejezet, 1.10 ábra (RACE: Reach, Act, Convert, Engage; Smart Insights, 2010)</p><div class="hj"><h5>Jegyzet</h5><p>A táblázat Chaffey RACE-keretének mutatói: Reach (elérés): egyedi látogatók és követők, közönségarány, bevétel vagy célérték látogatásonként. Act (interakció): visszafordulási arány, oldalak látogatásonként, lead-konverzió. Convert (konverzió): konverziós arány, eladás, bevétel és árrés. Engage (megtartás): aktív vevők aránya, követői elköteleződés, ismételt vásárlás.</p><p>A 2016-os könyvben a visszafordulási arány még egyoldalas látogatást jelent. A GA4-ben jelenleg az elköteleződött munkamenet ellentettje, erről a GA4-diánál lesz szó.</p><p>A RACE négy szakasza összepárosítható a mai öt állomással: elérés a megjelenés és a kattintás, interakció az érkezés és a haladás, konverzió a konverzió, megtartás a visszatérés. Ez a párosítás saját következtetés.</p></div></div>
-<div data-n="m3"><h4>Mi számít igazán?</h4><p class="src top">Forrás: az oktató összefoglalása a platformok súgói alapján (Google Ads, Google Search Console, Meta, YouTube, GA4); az e-mail megnyitásról: Apple Mail Privacy Protection, 2021</p><div class="hj"><h5>Jegyzet</h5><p>A táblázat összefoglaló, nem szabály: mindig a célból következik, mi a KPI. Egy ismertségi kampánynál például a megjelenés és az elérés is számít.</p><p>Az e-mail megnyitási aránya 2021 óta kevésbé megbízható, mert az Apple Mail Privacy Protection funkciója a leveleket előre letöltheti, és ez megnyitásnak számít. Ezért a kattintás a megbízhatóbb jel.</p><p>A helyezés egy-egy szóra keveset mond önmagában: a Search Console-ban azt érdemes nézni, hogy a fontos keresésekre hányan kattintanak, és melyik oldalra érkeznek.</p></div></div>
-<div data-n="m4"><h4>Egy lánc, egy számolás</h4><p class="src top">Forrás: az oktató szemléltető példája</p><div class="hj"><h5>Jegyzet</h5><p>A számok kitaláltak, a képletek nem: kattintás = megjelenés × CTR; konverzió = kattintás × konverziós arány; CPC = költség / kattintás; CPA = költség / konverzió. Ha bevétel is van, ROAS = bevétel / hirdetési költség.</p><p>A két javítás ugyanannyi vásárlást hoz, de máshol kell keresni: a CTR a hirdetésen múlik, a konverziós arány az oldalon. Ez a mai tanulság: végig kell menni a láncon, és megkeresni, hol szakad.</p></div></div>
+<div data-n="m2"><h4>Melyik szakaszban mit mérünk</h4><p class="src top">Forrás: Chaffey, Ellis-Chadwick: Digital Marketing, 1. fejezet, 1.10 ábra (RACE: Reach, Act, Convert, Engage; Smart Insights, 2010)</p><div class="hj"><h5>Jegyzet</h5><p>A táblázat Chaffey RACE-keretének mutatói: Reach (elérés): egyedi látogatók és követők, közönségarány, bevétel vagy célérték látogatásonként. Act (interakció): visszafordulási arány, oldalak látogatásonként, lead-konverzió. Convert (konverzió): konverziós arány, eladás, bevétel és árrés. Engage (megtartás): aktív vevők aránya, követői elköteleződés, ismételt vásárlás.</p><p>A 2016-os könyvben a visszafordulási arány még egyoldalas látogatást jelent. A GA4-ben jelenleg az elköteleződött munkamenet ellentettje, erről a GA4-diánál lesz szó.</p><p>A RACE négy szakasza összepárosítható a mai öt állomással: elérés a megjelenés és a kattintás, interakció az érkezés és a haladás, konverzió a konverzió, megtartás a visszatérés. Ez a párosítás saját következtetés.</p></div></div>
+<div data-n="m3"><h4>Melyik csatornán mit mérünk</h4><p class="src top">Forrás: az oktató összefoglalása a platformok súgói alapján (Google Ads, Google Search Console, Meta, YouTube, GA4); az e-mail megnyitásról: Apple Mail Privacy Protection, 2021</p><div class="hj"><h5>Jegyzet</h5><p>A táblázat összefoglaló, nem szabály: mindig a célból következik, mi a KPI. Egy ismertségi kampánynál például a megjelenés és az elérés is számít.</p><p>Az e-mail megnyitási aránya 2021 óta kevésbé megbízható, mert az Apple Mail Privacy Protection funkciója a leveleket előre letöltheti, és ez megnyitásnak számít. Ezért a kattintás a megbízhatóbb jel.</p><p>A helyezés egy-egy szóra keveset mond önmagában: a Search Console-ban azt érdemes nézni, hogy a fontos keresésekre hányan kattintanak, és melyik oldalra érkeznek.</p></div></div>
+<div data-n="m4"><h4>Mit, hogyan mérünk és számolunk</h4><p class="src top">Forrás: az oktató szemléltető példája</p><div class="hj"><h5>Jegyzet</h5><p>A számok kitaláltak, a képletek nem: kattintás = megjelenés × CTR; konverzió = kattintás × konverziós arány; CPC = költség / kattintás; CPA = költség / konverzió. Ha bevétel is van, ROAS = bevétel / hirdetési költség.</p><p>A két javítás ugyanannyi vásárlást hoz, de máshol kell keresni: a CTR a hirdetésen múlik, a konverziós arány az oldalon. Ez a mai tanulság: végig kell menni a láncon, és megkeresni, hol szakad.</p></div></div>
+<div data-n="et"><h4>Melyik eszköz melyik körben lát?</h4><p class="src top">Forrás: Google Ads súgó, Meta Business súgó, Google Search Console súgó, Google Analytics súgó; Kaushik: See-Think-Do-Care; az összerendelés az oktató összefoglalása</p><div class="hj"><h5>Jegyzet</h5><p>A hirdetési fiókok (Google Ads, Meta Hirdetéskezelő) a saját hirdetéseidet látják: a See körben a megjelenést és az elérést, a Think körben a kattintást, a Do körben a konverziót is, ha a mérés be van kötve. A Google-címke vagy a Meta pixel küldi vissza nekik, mi történt az oldalon.</p><p>A Search Console a Google organikus találatait látja. A keresőkifejezésből látszik a szándék: a „hogyan, melyik” keresés Think, a márkanév keresése Do, ahogy a 2. alkalmon néztük.</p><p>A GA4 attól a pillanattól lát, hogy valaki megérkezik az oldalra: elköteleződés és feliratkozás (Think), kulcsesemény és vásárlás (Do), visszatérő felhasználó (Care).</p><p>A mérőkód (Google-címke, Meta pixel) nem külön riport, hanem a kód, ami az adatot küldi. Ha nincs telepítve, vagy a látogató elutasította a sütiket, a riportok ezt a részt nem vagy csak modellezve mutatják.</p><p>Az összerendelés a négy körhöz az oktató összefoglalása, nem egy könyv ábrája.</p></div></div>
 <div data-n="k3"><h4>A Google Ads fiók felépítése</h4><p class="src top">Forrás: Google Ads súgó (fiókszerkezet, kampánytípusok, kulcsszó-egyezési típusok, reszponzív keresési hirdetések); a felületek változnak, az óra előtt érdemes ránézni</p><div class="hj"><h5>Jegyzet</h5><p>Négy szint: a fiók (számlázás, hozzáférések, konverziókövetés), a kampány (cél, kampánytípus, napi keret, ajánlattételi stratégia, hely, nyelv, ütemezés), a hirdetéscsoport (egy szűk téma kulcsszavakkal) és a hirdetés.</p><p>A kulcsszó egyezési típusa dönti el, mennyire tág keresésekre jelenik meg a hirdetés: széles egyezés, kifejezésegyezés, pontos egyezés. A kizáró kulcsszóval mondod meg, mire ne jelenjen meg. A reszponzív keresési hirdetésbe legfeljebb 15 címsort és 4 leírást írhatsz, a Google ezekből rakja össze a megjelenő változatot.</p><p>Az alapbeállítások közül a legfontosabb a konverziókövetés: enélkül a fiók csak a kattintásig lát, és a konverzióra optimalizáló ajánlattétel sem működik.</p><p>Az utolsó mondat (egy hirdetéscsoport, egy téma) az oktató összefoglalása, a 4. alkalom „Amit a hirdetés ígért” gondolatára épül.</p></div></div>
 <div data-n="k3b"><h4>A Meta-hirdetés felépítése</h4><p class="src top">Forrás: Meta Business súgó (hirdetési fiók, kampánycélok, hirdetéskészlet, elhelyezések, Meta pixel és Conversions API); a felületek változnak, az óra előtt érdemes ránézni</p><div class="hj"><h5>Jegyzet</h5><p>A Metán is három szint van a fiók alatt: kampány, hirdetéskészlet, hirdetés. A kampány a célt adja meg: ismertség, forgalom, interakció, potenciális ügyfelek, alkalmazás népszerűsítése, értékesítés. A hirdetéskészletben döntesz a közönségről, az elhelyezésről, a keretről és az ütemezésről, és arról, mire optimalizáljon a rendszer. A hirdetésben a kreatív van: formátum, szöveg, címsor, gomb, cél-URL.</p><p>A mérés a Meta pixellel és a Conversions API-val működik: a pixel a böngészőből, a Conversions API a szerverről küldi az eseményeket.</p><p>Az utolsó mondat (a Google-ban a keresés, a Metán a közönség dönt) saját következtetés, a 4. alkalom szándékállapotára épül: a keresőben az ember kimondja, mit akar, a hírfolyamban neked kell megtalálnod.</p></div></div>
-<div data-n="k4"><h4>Melyik oszlop melyik állomás?</h4><p class="src top">Forrás: oktató; Kingsnorth: Digital Marketing Strategy, 6. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>Mindkét fiók riportjában ugyanazok az oszlopok térnek vissza: megjelenés, kattintás, CTR, CPC, konverzió, konverziónkénti költség. A terem mondja be, melyik oszlop melyik állomáshoz tartozik, utána nyissátok ki a megoldást. A fiók a megjelenéstől a kattintásig és a konverzióig lát; az érkezést és a haladást a weboldal mérése látja.</p></div></div>
-<div data-n="k5"><h4>Kié a hiba?</h4><p class="src top">Forrás: Chaffey, Ellis-Chadwick: Digital Marketing, 8. fejezet, 8.8 ábra; 9. fejezet; Kingsnorth: 6. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>Chaffey 8.8 ábrája a láncot lépcsőként mutatja: megjelenés, kattintás, látogatás, lead, eladás, és minden lépés között egy hatékonysági mutató.</p><p>Chaffey: egy hirdetés hozhat kattintást vagy forgalmat úgy, hogy a weboldalon nem éri el a kívánt eredményt, vagy egyszerűen rossz a látogatók profilja. Ez visszautal a 3. témára: az oldalra, ahová érkezik.</p></div></div>
-<div data-n="k6"><h4>Minden esemény</h4><p class="src top">Forrás: GA4 súgó (események, elköteleződött munkamenet; a 3. alkalom webkutatása, 2026. október 5.); Chaffey, Ellis-Chadwick: 10. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>A GA4-ben minden interakció esemény, az oldalmegtekintés is. A munkamenet alapértelmezésben 30 perc tétlenség után ér véget.</p><p>Elköteleződött munkamenet: legalább 10 másodpercig tart, vagy van benne kulcsesemény, vagy legalább két oldal- vagy képernyőmegtekintés. A visszafordulási arány a nem elköteleződött munkamenetek aránya. Chaffey 2016-ban még egyoldalas látogatásként írta le a visszafordulást: ugyanaz a szó, más szám.</p></div></div>
-<div data-n="k7"><h4>Honnan jött, és hol esik ki?</h4><p class="src top">Forrás: GA4 súgó (UTM, tölcsér-felfedezés); Chaffey, Ellis-Chadwick: 10. fejezet, 10.4 ábra</p><div class="hj"><h5>Jegyzet</h5><p>Az UTM-paraméterek (forrás, médium, kampány) mondják meg a GA4-nek, honnan jött a látogató. Ha hiányoznak, a fizetett kattintás is más forrásnak látszhat.</p><p>Chaffey: a lemorzsolódás lépésenként mérhető a landingtől a pénztárig, és szakaszonként más az oka. A négy ok besorolása a dián a beszélgetés kiindulópontja, nem egyetlen helyes válasz.</p></div></div>
-<div data-n="k8"><h4>Négy ember a szám mögött</h4><p class="src top">Forrás: Kingsnorth: Digital Marketing Strategy, 14. fejezet; Chaffey, Ellis-Chadwick: 9. fejezet; Google Ads súgó (minőségi mutató); Google Analytics súgó (attribúciós modellek, 2023)</p><div class="hj"><h5>Jegyzet</h5><p>Kingsnorth: „Data is in itself worthless.” Minden lépésnél ember hibázhat: a termékben, a telepítésben, a beállításban, az értelmezésben. Ezért az első hibakeresési lépés a műszer, nem a kampány (saját következtetés).</p><p>A platform cserélődik: Chaffey 2016-ban a minőségi mutatót a rangsor kulcsaként írja le, a jelenlegi Google Ads súgó szerint diagnosztikai eszköz, és nem bemenete az aukciónak. Kingsnorth öt attribúciós modellt tanít; a GA4-ben 2023 novembere óta az adatvezérelt és az utolsó kattintásos modell maradt.</p></div></div>
-<div data-n="k9"><h4>Ami a sávon múlik</h4><p class="src top">Forrás: ePrivacy irányelv, 5. cikk (3); GDPR, 7. cikk (3); EUB, C-673/17, Planet49 (2019); Google Consent Mode súgó; Chaffey, Ellis-Chadwick: 3. és 10. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>Az ePrivacy irányelv 5. cikk (3): a felhasználó végberendezésén tárolt információhoz előzetes hozzájárulás kell, kivéve, ha feltétlenül szükséges a kért szolgáltatáshoz. A GDPR 7. cikk (3): a hozzájárulás visszavonása legyen ugyanolyan egyszerű, mint a megadása. Az EUB a Planet49 ügyben kimondta: az előre bejelölt négyzet nem érvényes hozzájárulás.</p><p>Consent Mode: alap módban hozzájárulás előtt nem indul mérőkérés; haladó módban a Google sütik nélküli jelzéseket kap, és modellez. Hozzájárulási arányra nincs ellenőrzött forrásunk, ezért szám nincs a dián.</p><p>Élőben: Chrome DevTools, Network fül, szűrés a GA4 kéréseire (collect), a sáv elfogadása előtt és után.</p></div></div>
-<div data-n="b1"><h4>Bemutató · Tunki-Tunki kívülről</h4><p class="src top">Forrás: oktató; a hirdetéstárak és a márka weboldala, élő keresés</p><div class="hj"><h5>Jegyzet</h5><p>A 3. alkalmon azt néztük, hogyan fogadja a Tunki-Tunki oldala a látogatót. Most azt, hogy mit lát ebből a márka. A beadandó négy lépésén megyünk végig, ugyanabban a sorrendben, ahogy ti is fogjátok.</p><p>Ami a hirdetéstárban látszik, az a mai nap állapota. Ha nem fut hirdetés, a lánc a keresésnél indul.</p></div></div>
-<div data-n="g1"><h4>A hatodik beadandó</h4><p class="src top">Forrás: oktató</p><div class="hj"><h5>Jegyzet</h5><p>Nem javítotok, hanem végigmentek a láncon kívülről, és megkeresitek, hol szakadhat. A tanulság itt válik gyakorlattá: a diagnózis sorrend kérdése.</p><p>Ha a márkának nincs futó hirdetése, a lánc a keresésnél indul: írjátok be a márka nevét, és az első találattól mentek tovább.</p><p>A leadási űrlapon minden kérdés mellett ott a minta, hogyan néz ki egy jó válasz.</p></div></div>
+<div data-n="k3s"><h4>Keresési kampány létrehozása</h4><p class="src top">Forrás: a Google Ads kampánylétrehozó varázslója, 2026. november 22-i állapot (OKTATÁS mintafiók)</p><div class="hj"><h5>Jegyzet</h5><p>A hat lépés a varázsló menüjét követi egyszerűsítve. A varázsló közben több kérdést is feltesz (konverziós cél, AI Max, ügyfélszerzés): ezeket élőben átléphetitek, kezdőknek a hat lépés a lényeg.</p><p>Élőben az OKTATÁS mintafiókban építsétek fel közösen: a kulcsszavakat és a hirdetés szövegét a terem adja. A végén nem közzétesszük, piszkozat marad. A fiókban nincs fizetési mód, így véletlenül sem tud elindulni.</p><p>Ha a Google menet közben megerősítést kér, váltsatok át a kész mintakampányra.</p></div></div>
+<div data-n="k3bs"><h4>Meta-hirdetés létrehozása</h4><p class="src top">Forrás: Meta Business súgó (kampány, hirdetéskészlet, hirdetés létrehozása)</p><div class="hj"><h5>Jegyzet</h5><p>A hat lépés a három szintet követi: a kampánynál a cél, a hirdetéskészletnél a közönség, az elhelyezés és a keret, a hirdetésnél a kreatív és a link.</p><p>A különbség a Google-höz képest: ott a keresés mondja meg, kinek jelenik meg a hirdetés, itt neked kell kijelölni a közönséget.</p><p>Élőben a kész piszkozat kampányt mutasd meg, ne tedd közzé.</p></div></div>
+<div data-n="k4"><h4>Mit jelentenek a fiók oszlopai?</h4><p class="src top">Forrás: oktató; Kingsnorth: Digital Marketing Strategy, 6. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>Mindkét fiók riportjában ugyanazok az oszlopok térnek vissza: megjelenés, kattintás, CTR, CPC, konverzió, konverziónkénti költség. Minden kártyán ott van, mit jelent az oszlop. Körök szerint: See (megjelenés); Think (kattintás, CTR, CPC); Do (konverzió, konverziónkénti költség). A fiók a megjelenéstől a kattintásig és a konverzióig lát; az érkezést és a haladást a weboldal mérése látja.</p></div></div>
+<div data-n="k5"><h4>Hirdetés vagy weboldal: hol a hiba?</h4><p class="src top">Forrás: Chaffey, Ellis-Chadwick: Digital Marketing, 8. fejezet, 8.8 ábra; 9. fejezet; Kingsnorth: 6. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>Chaffey 8.8 ábrája a láncot lépcsőként mutatja: megjelenés, kattintás, látogatás, lead, eladás, és minden lépés között egy hatékonysági mutató.</p><p>Chaffey: egy hirdetés hozhat kattintást vagy forgalmat úgy, hogy a weboldalon nem éri el a kívánt eredményt, vagy egyszerűen rossz a látogatók profilja. Ez visszautal a 3. témára: az oldalra, ahová érkezik.</p></div></div>
+<div data-n="sc"><h4>Search Console: mi történik a keresőben</h4><p class="src top">Forrás: Google Search Console súgó (Teljesítmény-jelentés, oldalindexelés)</p><div class="hj"><h5>Jegyzet</h5><p>A Search Console a Google ingyenes eszköze a weboldal tulajdonosának. A Teljesítmény-jelentés négy mutatót ad: kattintás, megjelenés, CTR (a kattintások és a megjelenések aránya) és átlagos pozíció. Ezeket keresőkifejezés, oldal, ország, eszköz, keresési megjelenés és dátum szerint lehet bontani; alapból az elmúlt három hónapot mutatja.</p><p>Az oldalindexelési jelentés azt mutatja meg, mely oldalaidat ismeri és veszi fel a Google a találatai közé. Ha egy oldal nincs indexelve, organikusan nem is jelenhet meg.</p><p>A Search Console csak a Google organikus keresését látja: a hirdetéseket nem, és azt sem, mi történik az oldalon a kattintás után. Az utóbbit a GA4 látja. Hozzáférni csak a saját, ellenőrzött oldaladhoz lehet.</p><p>A 4. alkalom keresős részéhez kötve: a „Mit mutat a valóság” kérdésre a SEO-nál ez a válasz.</p></div></div>
+<div data-n="g0"><h4>Mi kell ahhoz, hogy mérni tudjunk?</h4><p class="src top">Forrás: Google Analytics súgó (Analytics beállítása webhelyhez)</p><div class="hj"><h5>Jegyzet</h5><p>Négy lépés: van egy weboldal, létrehozol egy GA4-fiókot, a mérőkód bekerül az oldalba, és innentől gyűlik az adat. A GA4 nem lát vissza: amit a mérőkód telepítése előtt csináltak a látogatók, az nincs meg.</p><p>A mérőkód hivatalos neve Google-címke. A mérési azonosító G- betűkkel kezdődik. A népszerű webshopmotorokban és weboldal-építőkben elég ezt az azonosítót megadni egy beállítási mezőben.</p><p>Új fióknál az első adatok megjelenéséig akár egy-két nap is eltelhet; a Valós idejű riport azonnal mutatja, hogy a mérés működik.</p></div></div>
+<div data-n="k6"><h4>Alapfogalmak</h4><p class="src top">Forrás: Google Analytics súgó (felhasználók, munkamenetek, események); a példa az oktatóé</p><div class="hj"><h5>Jegyzet</h5><p>Három szint, egymásba ágyazva: egy felhasználónak több munkamenete lehet, egy munkamenetben több esemény történik.</p><p>A felhasználó nem ember, hanem böngésző vagy eszköz: ha Anna telefonon és laptopon is megnézi az oldalt, a GA4 két felhasználót láthat. A munkamenet akkor ér véget, ha a látogató 30 percig nem csinál semmit.</p><p>Az Anna-példa: kedden 3 esemény, pénteken 2, összesen 5. A GA4-ben az eseményeknek angol nevük van (page_view, scroll, form_submit), a demófiókban ezeket fogják látni.</p></div></div>
+<div data-n="k6c"><h4>Mit látsz a riportokban?</h4><p class="src top">Forrás: Google Analytics súgó (elköteleződött munkamenet, kulcsesemények)</p><div class="hj"><h5>Jegyzet</h5><p>Öt dolog, amit a demófiókban is megmutatsz. Az elköteleződött munkamenet pontos meghatározása: legalább 10 másodpercig tart, vagy van benne kulcsesemény, vagy legalább két oldalmegtekintés.</p><p>A kulcseseményt neked kell megjelölni: a GA4 magától nem tudja, hogy a vásárlás vagy az ajánlatkérés a fontos. Ha nincs beállítva, a riportban nulla áll, és ez nem azt jelenti, hogy nem volt vásárlás. A Google Adsben ugyanezt konverziónak hívják.</p><p>A forrás pontos megkülönböztetéséhez UTM kell, erről szól az UTM-dia.</p></div></div>
+<div data-n="ga"><h4>GA4: négy riport</h4><p class="src top">Forrás: Google Analytics súgó (Demófiók; forgalomszerzés, oldalak és képernyők, kulcsesemények, tölcsérfelfedezés)</p><div class="hj"><h5>Jegyzet</h5><p>A Google nyilvános demófiókot tart fenn, benne a Google Merchandise Store webshop GA4-tulajdonával: forgalomforrás, tartalom és tranzakciós adatok. Bárki megnyithatja a Google-fiókjával, a Google Analytics súgó „Demófiók” oldalán lévő linkkel. Csak megtekintő jogot ad, és a Google szerint az adatok szándékosan torzítottak (obfuszkáltak), ezért konkrét számot nem idézünk belőle, csak a riportok logikáját nézzük.</p><p>A négy riport: forgalomszerzés (honnan jöttek a látogatók: forrás, médium, kampány; itt látszik, ha az UTM hiányzik), oldalak és képernyők (hova érkeztek, mit néztek meg), kulcsesemények (az üzletnek fontos cselekvések, például vásárlás), tölcsérfelfedezés (lépésenként hányan jutnak tovább). A menüpontok neve a felület nyelvétől függően kicsit eltérhet.</p></div></div>
+<div data-n="k7"><h4>Mi az UTM-paraméter, és hogyan készül?</h4><p class="src top">Forrás: Google Analytics súgó (kampányadatok gyűjtése egyéni URL-ekkel); Kampány-URL-készítő (ga-dev-tools.google)</p><div class="hj"><h5>Jegyzet</h5><p>Az UTM-paraméter a link végére írt címke. A weboldal ugyanúgy töltődik be, de a GA4 ebből tudja, honnan jött a látogató. Ha hiányzik, a fizetett Facebook-kattintás és az organikus poszt egy sorban jelenik meg, és nem látod, melyik kampány mit hozott.</p><p>Három értéket mindig érdemes megadni: forrás (source), médium (medium), kampány (campaign). A tartalom (content) akkor kell, ha egy kampányon belül több hirdetést akarsz megkülönböztetni.</p><p>Élőben: nyisd meg a Kampány-URL-készítőt, töltsd ki a márka oldalával, és mutasd meg, hogyan áll össze a link. Utána a GA4 demófiókban a Forgalomszerzés riportban mutasd meg, hol jelenik meg a forrás, a médium és a kampány.</p><p>A Google Ads automatikus címkézést használ (gclid), ott nem kell kézzel UTM-et írni. A Metán és a hírlevélben igen. A példában a webcím kitalált.</p></div></div>
+<div data-n="k7b"><h4>Hol esik ki a látogató?</h4><p class="src top">Forrás: GA4 súgó (tölcsér-felfedezés); Chaffey, Ellis-Chadwick: 10. fejezet, 10.4 ábra</p><div class="hj"><h5>Jegyzet</h5><p>Chaffey: a lemorzsolódás lépésenként mérhető a landingtől a pénztárig, és szakaszonként más az oka. A négy ok besorolása a dián a beszélgetés kiindulópontja, nem egyetlen helyes válasz.</p></div></div>
+<div data-n="k8"><h4>Hol csúszhat hiba a mérésbe?</h4><p class="src top">Forrás: Kingsnorth: Digital Marketing Strategy, 14. fejezet; Chaffey, Ellis-Chadwick: 9. fejezet; Google Ads súgó (minőségi mutató); Google Analytics súgó (attribúciós modellek, 2023)</p><div class="hj"><h5>Jegyzet</h5><p>Kingsnorth: „Data is in itself worthless.” Minden lépésnél ember hibázhat: a termékben, a telepítésben, a beállításban, az értelmezésben. Ezért az első hibakeresési lépés a mérés, nem a kampány (saját következtetés).</p><p>A platform cserélődik: Chaffey 2016-ban a minőségi mutatót a rangsor kulcsaként írja le, a jelenlegi Google Ads súgó szerint diagnosztikai eszköz, és nem bemenete az aukciónak. Kingsnorth öt attribúciós modellt tanít; a GA4-ben 2023 novembere óta az adatvezérelt és az utolsó kattintásos modell maradt.</p></div></div>
+<div data-n="k9"><h4>Sütisáv és hozzájárulás</h4><p class="src top">Forrás: ePrivacy irányelv, 5. cikk (3); GDPR, 7. cikk (3); EUB, C-673/17, Planet49 (2019); Google Consent Mode súgó; Chaffey, Ellis-Chadwick: 3. és 10. fejezet</p><div class="hj"><h5>Jegyzet</h5><p>Az ePrivacy irányelv 5. cikk (3): a felhasználó végberendezésén tárolt információhoz előzetes hozzájárulás kell, kivéve, ha feltétlenül szükséges a kért szolgáltatáshoz. A GDPR 7. cikk (3): a hozzájárulás visszavonása legyen ugyanolyan egyszerű, mint a megadása. Az EUB a Planet49 ügyben kimondta: az előre bejelölt négyzet nem érvényes hozzájárulás.</p><p>Consent Mode: alap módban hozzájárulás előtt nem indul mérőkérés; haladó módban a Google sütik nélküli jelzéseket kap, és modellez. Hozzájárulási arányra nincs ellenőrzött forrásunk, ezért szám nincs a dián.</p><p>Élőben: Chrome DevTools, Network fül, szűrés a GA4 kéréseire (collect), a sáv elfogadása előtt és után.</p></div></div>
+<div data-n="t1"><h4>Eszközök a hirdetésekhez</h4><p class="src top">Forrás: a felsorolt eszközök saját súgói; a linkek 2026. november 22-én</p><div class="hj"><h5>Jegyzet</h5><p>Öt eszköz, amivel a lánc első két állomását (megjelenés, kattintás) látod. A Google Ads és a Meta Hirdetéskezelő a hirdető saját fiókja: ide csak az lép be, akinek hozzáférése van. A Meta hirdetéstára és a Google Átláthatósági Központ bárki számára nyitott: itt nézed meg, mit hirdet egy márka, akár a versenytárs. A Kampány-URL-készítő a Google ingyenes eszköze: UTM-paramétereket tesz a linkre, hogy a GA4 forgalomszerzés-riportjában látszódjon, melyik kampány hozta a látogatót.</p></div></div>
+<div data-n="t2"><h4>Eszközök a weboldalhoz és a méréshez</h4><p class="src top">Forrás: a felsorolt eszközök saját súgói; a linkek 2026. november 22-én</p><div class="hj"><h5>Jegyzet</h5><p>Öt eszköz a lánc második felére (érkezés, haladás, konverzió) és a mérésre. A GA4 és a Search Console riportokat ad; a Google demófiókjában a GA4 belépés nélkül, csak Google-fiókkal megnézhető. A Tag Assistant és a Meta Pixel Helper azt mutatja meg, hogy a mérőkód egyáltalán fut-e az oldalon, és mit küld: ez a hibakeresés első lépése. A Microsoft Clarity ingyenes hőtérképet és munkamenet-felvételt ad: a szám megmutatja, hol akad el a látogató, a felvétel azt, hogy mi történik ott.</p><p>A Chrome DevTools Network fülén, a „collect” szóra szűrve látszik, hogy elindul-e a GA4 mérőkérése, és hogy a sütisávon hozott döntés előtt vagy után.</p></div></div>
 <div data-n="g2"><h4>Zárás</h4><p class="src top">Forrás: oktató</p><div class="hj"><h5>Jegyzet</h5><p>A tanulság utolsó mondata. A teljes tanulság: a diagnózis sorrend kérdése, nem tudásé. Végig kell menni a láncon a megjelenéstől a konverzióig, és megkeresni, hol szakad.</p></div></div>
 </aside>
 

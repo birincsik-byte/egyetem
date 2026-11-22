@@ -1,5 +1,23 @@
 # 6. alkalom · Mit mutat a valóság · 2026. november 23.
 
+- `online-marketing-2026-evad-6-epizod.html` v1.21 · 2026. november 22.: két sorvezető dia hat-hat lépéssel (keresési kampány létrehozása a Google Adsben; Meta-hirdetés létrehozása), a gombok ide kerültek; a Google gomb az OKTATÁS mintafiókra mutat (719-645-3654). „Alapfogalmak” cím (v1.20). 26 dia.
+- `online-marketing-2026-evad-6-epizod.html` v1.19 · 2026. november 22.: egységes kártyanézet: minden doboz fehér, 1 px vonal, 12 px sarok (lépések, képletkártyák, példa, eszköztérkép, UTM); alapelemek: kártya, táblázat, lánc, kiemelő doboz, kék gomb.
+- `online-marketing-2026-evad-6-epizod.html` v1.18 · 2026. november 22.: a GA4 blokk kezdőknek: mi kell a méréshez (weboldal, GA4-fiók, mérőkód, riportok), három alapfogalom magyar példával, mit látsz a riportokban (öt sor). Az eseménytípusok táblázata kikerült.
+- `online-marketing-2026-evad-6-epizod.html` v1.17 · 2026. november 22.: a GA4 események diája helyett három alapfogalom-dia: felhasználó / munkamenet / esemény (Anna-példa); mit mér magától és mit kell beállítani; a riportok mutatói. 24 dia.
+- `online-marketing-2026-evad-6-epizod.html` v1.16 · 2026. november 22.: az eszköztérkép táblázat helyett színkódolt rács (See, Think, Do, Care), pöttyök nélkül.
+- `online-marketing-2026-evad-6-epizod.html` v1.15 · 2026. november 22.: új sorrend az élő bemutatóhoz: GA4 (demófiók), UTM, Google Ads, Meta, Search Console; mindegyiken egységes kék „… megnyitása →” gomb.
+- `online-marketing-2026-evad-6-epizod.html` v1.14 · 2026. november 22.: UTM-tutorial dia (mi ez, paraméterek, négy lépés, Kampány-URL-készítő gomb), a kiesési pontok külön dián; közvetlen GA4 demófiók-link a GA4-dián és az eszközdián (v1.13). 22 dia.
+- `online-marketing-2026-evad-6-epizod.html` v1.12 · 2026. november 22.: a hangzatos diacímek helyett leíró címek (pl. „Mit, hogyan mérünk és számolunk”), a „Szemléltető számok” sor és a GA4-dia záró mondata kikerült.
+- `online-marketing-2026-evad-6-epizod.html` v1.10 · 2026. november 22.: az „Egy lánc, egy számolás” dia rendezve: lánc a költséggel, négy képletkártya (eredmény felül, tört alatta), két „mi lenne, ha” kártya.
+- `online-marketing-2026-evad-6-epizod.html` v1.9 · 2026. november 22.: a képletek rendes törtként (számláló, törtvonal, nevező).
+- `online-marketing-2026-evad-6-epizod.html` v1.8 · 2026. november 22.: az „Egy lánc, egy számolás” dián kiírt képletek (kattintás, vásárlás, CTR, konverziós arány, CPC, CPA).
+- `online-marketing-2026-evad-6-epizod.html` v1.7 · 2026. november 22.: az ötállomásos lánc helyett See-Think-Do-Care keret: „Melyik körben mit mérünk?” és „Melyik eszköz melyik körben lát?” dia, a diák felső címkéi is STDC szerint.
+- `online-marketing-2026-evad-6-epizod.html` v1.6 · 2026. november 22.: kikerült négy dia: visszamutatás az 5. beadandóra, a Miről szól / Kulcsgondolat / Tanulság hármas, az egyéni nyitókérdés és az „Egy szám, sok kérdés”. 21 dia.
+- `online-marketing-2026-evad-6-epizod.html` v1.5 · 2026. november 22.: kikerült a záró „Hol szakadhat a márkátok lánca?” beadandó-dia (helyette közös bemutató a Meta, Google Ads és GA4 felületén), a nyitókérdés címkéi és a „A tematikából” címkesor. 25 dia.
+- `online-marketing-2026-evad-6-epizod.html` v1.4 · 2026. november 22.: „Mit jelentenek a fiók oszlopai?” dia: a lenyitható „Melyik állomás?” mezők helyett minden kártyán egyszerű magyarázat, hogy mit jelent az oszlop.
+- `online-marketing-2026-evad-6-epizod.html` v1.3 · 2026. november 22.: a „műszer” helyett mindenhol „mérés” (a deckben és az app ep6 mezőjében, app v2.24).
+- v1.2 · 2026. november 22.: a Tunki-Tunki bemutató helyett két eszköztár-dia (a hirdetés oldala; az oldal és a műszer), eszközönként mire jó, mit mutatsz élőben, Megnyitás link. 26 dia.
+- `online-marketing-2026-evad-6-epizod.html` v1.1 · 2026. november 22.: három új dia: eszköztérkép (melyik eszköz mit lát a láncból), Search Console, GA4 belülről (négy riport, élőben a Google demófiókjában); a fiók oszlopainál a kinyitható felirat „Melyik állomás? Nyisd ki”. 25 dia.
 - `online-marketing-2026-evad-6-epizod.html` v1.0 · 2026. november 9.: a nappali deck, 22 dia, a levelezős változatból. Új: az öt lépés, visszamutatás az 5. beadandóra, egyéni nyitókérdés, Tunki-Tunki bemutató kívülről, a beadandó diája Leadás gombbal. Kimaradt: a félév összefoglaló diája (az a 7. alkalomé).
 - A beadandó az `app.html` `ep6` mezőiben (app v2.23): négy lépés, minden kérdés mellett minta, szavazás nélkül.
 - `vazlat-6-alkalom.md`: a 2026. október 11-i vázlat forrástérképpel.
