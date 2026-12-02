@@ -28,6 +28,24 @@ Ebből származik a kezdőlap gombjainak és a felső sáv elemeinek állapota i
 
 ---
 
+## 2026. december 2.: a 4., 5. és 6. alkalom a 3. alkalom mintájára
+
+A változás a generátorban készült (`forras/content.py`, `forras/build.py`), nem kézzel; a hét HTML ebből lett újragenerálva. Az új rész a `content.py` végén van, a „4-6. alkalom” fejléc alatt.
+
+- Oktatói közlés, 2026. december 2.: 2026. december 3-án dupla alkalom (a 4. és az 5. egy napon), 2026. december 10-én a bemutató és a közös átbeszélés. Ezért `SESS` 4. alkalma 2026. november 26. helyett 2026. december 3. A kezdőlapon a 4. és az 5. alkalomnál „dupla alkalom” áll a 8:00-12:00 helyett (a pontos óra nincs megadva), és „Hat csütörtökön át” helyett „Hat alkalmon át”.
+- `NYITVA = 5`: a 4. és az 5. alkalom kattintható, a 6. még szürke. A 6. megnyitása: `NYITVA = 6` és egy futtatás.
+- 4. diasor (v4.0, 24 dia): címlap; „Hol tartunk?”; „Ma kis lépésekben haladunk”; „Minden kis feladat új chatben indul” (a 2. feladattól a márkaasszisztens-projektben); 6 elméleti dia a LEGO Bank példájával; 10 kis feladat: kampánybrief; márkaasszisztens; tíz big idea; szlogen és teszt a personákon; kreatív koncepció; bevezetési és médiaterv; posztok és hírlevél szövege; weboldal szövegei és spotforgatókönyv; öt kész poszt; HTML hírlevél. Utána a régi 3 tippdia és a zárás („Szünet után folytatjuk, ma: 5. alkalom”).
+- 5. diasor (v5.0, 20 dia): címlap; „Hol tartunk?” (szünet előtt, ma); a mai nap; 5 elméleti dia; 8 kis feladat: kulcsszavak; weboldalterv; a weboldal megépítése; animált spot; szlogen a bannereken; a tenderdeck vázlata; a deck megépítése; próba az AI-jal. Utána a régi 3 tippdia és a zárás.
+- 6. diasor (v6.0, 12 dia): címlap; „Hol tartunk?”; a mai menet; a készítés története (elmélet); 3 kis feladat: a készítés története; utolsó simítás és export; hangos próba; „A bemutató menete”; „Közös átbeszélés”; a régi 2 tippdia; zárás.
+- A LEGO Bank példák forrása az oktató `LEGO_Bank` anyaga (stratégia, arculati könyv, weboldal-brief); ami ezen túlmegy (számok, célcsoport, kampányelemek, posztszöveg), a dián „kitalált” jelölést kapott.
+- `GOAL`, `SCOPE` 4-5, `DELIV[5]`, `GOAL[6]` és a `SESS` 4-5. alkalmának `out` sora frissült (1. diasor évadkártyája). A 6. alkalom `out` sora változatlan.
+- Generátor: új `sx_recap`, `sx_how`, `sx_info`, `sessionx_slides`; a `SPEC[4-6]` tábla tartalmazza a diák sorrendjét, a csempéket, az összefoglalót és a „hogyan dolgozunk” diát. `sx_agenda` új, elhagyható `rlab` paramétert kapott; `sx_theory` példadoboza elhagyható. A promptdoboz magassága a 4-6. diasorban is `64vh`. `task_index` a 3-6. alkalomnál 3. A `close_slide` a 4. alkalomnál a mai 5. alkalomra mutat.
+- A régi `STEPS`, `SUB`, `PROMPTS`, `INLINE` és `TOOLS` a 4-6. alkalomnál nincs használatban; a `TIPS[4-6]` változatlanul megy.
+- Verziók: 1. diasor v1.9, 2. diasor v2.8, 3. diasor v3.1 (csak a felső sáv, a közös CSS és a 3. diasor zárásán a dátum változott), 4. diasor v4.0, 5. diasor v5.0, 6. diasor v6.0, kezdőlap v1.7, mind 2026. december 2.
+- Még nincs átvezetve: a hallgatói feladatleírás (Claude-dokumentum) 4-6. alkalma.
+
+---
+
 ## 2026. november 17.: a 3. alkalom a 2. alkalom mintájára
 
 A változás a generátorban készült (`forras/content.py`, `forras/build.py`), nem kézzel; a hét HTML ebből lett újragenerálva.

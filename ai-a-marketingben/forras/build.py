@@ -262,7 +262,7 @@ ul.bring li{padding:.4em 0 .4em 1.5em;border-bottom:1px solid var(--line);positi
 ul.bring li::before{content:"→";position:absolute;left:0;color:var(--cobalt);font-weight:600}
 ul.bring li b{display:block;font-weight:600}
 .slide .recap h3.lbl.sp{margin-top:1.1em}
-html[data-deck="3"] .tk .prompt pre{max-height:64vh}
+html[data-deck="3"] .tk .prompt pre,html[data-deck="4"] .tk .prompt pre,html[data-deck="5"] .tk .prompt pre,html[data-deck="6"] .tk .prompt pre{max-height:64vh}
 .prompt pre b.pl{font-weight:700;color:var(--cobalt)}
 .prompt pre .role{background:var(--cobalt);color:#fff;font-weight:600;border-radius:4px;padding:.05em .35em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ask{margin-top:.9em;display:flex;gap:.8em;align-items:flex-start;background:#FDECEA;border:2px solid #D2352B;border-radius:10px;padding:.55em 1em;line-height:1.35}
@@ -587,7 +587,10 @@ RAG = {'2026. november 12.': '2026. november 12-én', '2026. november 19.': '202
 
 def close_slide(n):
     s = SESS[n-1]
-    if n < 6:
+    if n == 4:
+        nx = SESS[4]
+        nxt = {l: '<p class="lead">%s</p>' % (('Szünet után folytatjuk, ma: 5. alkalom: %s.' % nx['t']['hu']) if l == 'hu' else ('After the break we continue, today: session 5: %s.' % nx['t']['en'])) for l in LANGS}
+    elif n < 6:
         nx = SESS[n]
         th_d, th = THEORY[n+1]
         nxt = {l: ('<p class="lead">%s</p><p class="muted">%s</p>' % (
@@ -751,7 +754,7 @@ def strip(n):
 
 # ---------- a 2. alkalom: kis feladatok elmélettel ----------
 
-def sx_agenda(n, tiles, sumlab, lead, rhythm):
+def sx_agenda(n, tiles, sumlab, lead, rhythm, rlab=None):
     """A mai nap: a témát kis feladatokra szedjük, és ezekből áll össze az alkalom eredményterméke."""
     body = {}
     for l in LANGS:
@@ -764,7 +767,7 @@ def sx_agenda(n, tiles, sumlab, lead, rhythm):
         ts.append('<span class="pc sum">%s</span>' % sumlab[l])
         rh = rhythm[l]
         rhy = '<div class="rhythm">%s</div>' % ''.join('<div class="card%s"><span class="n">%d</span><h3>%s</h3><p>%s</p></div>' % ('', q + 1, t, d) for q, (t, d) in enumerate(rh))
-        body[l] = '<div class="build">%s</div><h3 class="lbl2">%s</h3>%s' % (''.join(ts), 'Minden témánál ugyanaz a menet' if l == 'hu' else 'Same rhythm for every topic', rhy)
+        body[l] = '<div class="build">%s</div><h3 class="lbl2">%s</h3>%s' % (''.join(ts), rlab[l] if rlab else ('Minden témánál ugyanaz a menet' if l == 'hu' else 'Same rhythm for every topic'), rhy)
     foot = {l: '<p class="deliv"><b>%s</b> %s</p>' % ('Mára elkészül:' if l == 'hu' else 'Done by today:', DELIV[n][l]) for l in LANGS}
     return j(kicker('A mai nap', "Today's plan", sess_lt(n)),
              tag('h2', L('Ma kis lépésekben haladunk', 'Today we go in small steps'), 'wide'),
@@ -788,7 +791,8 @@ def sx_theory(n, key):
         if t.get('formula'):
             h += '<div class="formula">%s</div>' % pmark(t['formula'][l])
         h += '<div class="thg">%s</div>' % ''.join('<div class="card%s"><h3>%s</h3><p>%s</p></div>' % (' alt' if q % 2 else '', a[l], b[l]) for q, (a, b) in enumerate(t['items']))
-        h += '<div class="ex"><small>%s</small><p>%s</p></div>' % (('Kitalált példa · ' + ex['hu']) if l == 'hu' else ('Made-up example · ' + ex['en']), t['ex'][l])
+        if t.get('ex'):
+            h += '<div class="ex"><small>%s</small><p>%s</p></div>' % (('Kitalált példa · ' + ex['hu']) if l == 'hu' else ('Made-up example · ' + ex['en']), t['ex'][l])
         body[l] = h
     return j(kicker('Elmélet', 'Theory', sess_lt(n)), tag('h2', t['t'], 'wide'), tag('p', t['lead'], 'lead'), body)
 
@@ -1016,7 +1020,59 @@ def session3_slides():
             out.append(sx_task(3, it[1]))
     return out
 
+# ---------- a 4-6. alkalom: a 3. alkalom mintájára (2026. december 2.) ----------
+
+def sx_recap(n):
+    R = SPEC[n]['recap']
+    body = {}
+    for l in LANGS:
+        li = lambda xs: ''.join('<li><b>%s</b>%s</li>' % (a, b) for a, b in xs)
+        left = '<div><h3 class="lbl">%s</h3><ul class="done">%s</ul><p class="today">%s</p></div>' % (
+            R['when'][l], ''.join('<li>%s</li>' % x for x in R['done'][l]), R['today'][l])
+        right = '<div><h3 class="lbl">%s</h3><ul class="bring">%s</ul><h3 class="lbl sp">%s</h3><ul class="bring">%s</ul></div>' % (
+            'Ma ezzel jössz' if l == 'hu' else 'Bring this today', li(R['bring'][l]),
+            'Ma ezekkel dolgozol' if l == 'hu' else 'Your tools today', li(R['tools'][l]))
+        body[l] = '<div class="recap">%s%s</div>' % (left, right)
+    return j(kicker('Összefoglaló', 'Recap', sess_lt(n)), tag('h2', L('Hol tartunk?', 'Where are we?'), 'wide'), body, tag('p', R['note'], 'note'))
+
+def sx_how(n):
+    H = SPEC[n]['how']
+    body = {}
+    for l in LANGS:
+        left = '<ol class="how">%s</ol>' % ''.join('<li><b>%s</b>%s</li>' % (a, b) for a, b in H['steps'][l])
+        right = prompt_box('Így néz ki minden prompt' if l == 'hu' else 'Every prompt looks like this', H['sk'][l])
+        right += '<div class="ask"><span class="al">%s</span><div><b>%s</b><p>%s</p></div></div>' % (
+            'TIPP' if l == 'hu' else 'TIP',
+            'Kérdezd meg nyugodtan, miből áll, amit készítesz.' if l == 'hu' else 'Feel free to ask what the thing you are making consists of.', H['ask'][l])
+        body[l] = copyfix('<div class="tk"><div>%s</div><div>%s</div></div>' % (left, right), l)
+    return j(kicker('Így dolgozunk', 'How we work', sess_lt(n)),
+             tag('h2', L('Minden kis feladat új chatben indul', 'Every small task starts in a new chat'), 'wide'),
+             tag('p', H['lead'], 'lead'), body)
+
+def sx_info(n, key):
+    t = SPEC[n]['theory'][key]
+    body = {l: '<div class="thg">%s</div>' % ''.join('<div class="card%s"><h3>%s</h3><p>%s</p></div>' % (' alt' if q % 2 else '', a[l], b[l]) for q, (a, b) in enumerate(t['items'])) for l in LANGS}
+    return j(kicker('A bemutató', 'The presentation', sess_lt(n)), tag('h2', t['t'], 'wide'), tag('p', t['lead'], 'lead'), body)
+
+def sessionx_slides(n):
+    S = SPEC[n]
+    out = [sx_recap(n)]
+    for it in S['slides']:
+        if it[0] == 'agenda':
+            out.append(sx_agenda(n, S['tiles'], S['sumlab'], S['lead'], S['rhythm'], S.get('rlab')))
+        elif it[0] == 'how':
+            out.append(sx_how(n))
+        elif it[0] == 'th':
+            out.append(sx_theory(n, it[1]))
+        elif it[0] == 'info':
+            out.append(sx_info(n, it[1]))
+        else:
+            out.append(sx_task(n, it[1]))
+    return out
+
 def deck_slides(n):
+    if n in (4, 5, 6):
+        return [title_slide(n)] + sessionx_slides(n) + tips_slides(n) + [close_slide(n)]
     if n == 3:
         return [title_slide(3)] + session3_slides() + tips_slides(3) + [close_slide(3)]
     if n == 2:
@@ -1035,7 +1091,7 @@ def deck_slides(n):
 
 def task_index(n):
     # a „Cél, scope, leadandó” dia sorszáma (1-től)
-    return 14 if n == 1 else (4 if n == 2 else (3 if n == 3 else 2))
+    return 14 if n == 1 else (4 if n == 2 else 3)
 
 def render_deck(n):
     s = SESS[n-1]
@@ -1117,8 +1173,8 @@ def render_index():
         else:
             links = '<a class="main off" aria-disabled="true" data-off="%s">%s</a> <a class="off" aria-disabled="true" data-off="%s" data-off-hash="#d%d">%s</a>' % (
                 FN(n), bi('Prezentáció', 'Slides'), FN(n), ti, bi('A feladat', 'The task'))
-        rows.append('<div class="alk"><div class="n">%d</div><div><b>%s</b><span class="d">%s · 8:00-12:00</span><p class="q">%s</p><p class="links">%s</p></div></div>' % (
-            n, bi(s['t']['hu'], s['t']['en']), bi(s['d']['hu'], s['d']['en']),
+        rows.append('<div class="alk"><div class="n">%d</div><div><b>%s</b><span class="d">%s · %s</span><p class="q">%s</p><p class="links">%s</p></div></div>' % (
+            n, bi(s['t']['hu'], s['t']['en']), bi(s['d']['hu'], s['d']['en']), (bi('dupla alkalom', 'double session') if n in (4, 5) else '8:00-12:00'),
             bi('Mára elkészül: ' + DELIV[n]['hu'][0].lower() + DELIV[n]['hu'][1:], 'Done by today: ' + DELIV[n]['en'][0].lower() + DELIV[n]['en'][1:]),
             links))
     doc = '''<!DOCTYPE html>
@@ -1180,7 +1236,7 @@ def render_index():
        bi('Pannon Egyetem · AI a marketingben · 2026 ősz · gyakorlat', 'University of Pannonia · AI in Marketing · autumn 2026 · practice'),
        bi('Marketing tender: valós márka egy elképzelt iparágban', 'Marketing pitch: a real brand in an imagined industry'),
        bi('Mi lenne, ha a Coca-Cola autómárka lenne.', 'What if Coca-Cola were a car brand?'),
-       bi('Hat csütörtökön át egy új márkát indítasz el ügynökségként, AI-jal. Minden alkalomhoz itt a diasor: a feladat, a promptjavaslatok és a tippek.', 'Over six Thursdays you launch a new brand as an agency, with AI. Here are the slides for every session: the task, the prompt suggestions and the tips.'),
+       bi('Hat alkalmon át egy új márkát indítasz el ügynökségként, AI-jal. Minden alkalomhoz itt a diasor: a feladat, a promptjavaslatok és a tippek.', 'Over six sessions you launch a new brand as an agency, with AI. Here are the slides for every session: the task, the prompt suggestions and the tips.'),
        '\n  '.join(rows),
        bi('Oktató: Birincsik Albert', 'Instructor: Albert Birincsik'), bi('Kilépés', 'Log out'), bi(*VER('index')))
     open(os.path.join(OUT, 'index.html'), 'w').write(doc)
