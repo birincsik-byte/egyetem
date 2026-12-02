@@ -42,6 +42,7 @@ A változás a generátorban készült (`forras/content.py`, `forras/build.py`),
 - Generátor: új `sx_recap`, `sx_how`, `sx_info`, `sessionx_slides`; a `SPEC[4-6]` tábla tartalmazza a diák sorrendjét, a csempéket, az összefoglalót és a „hogyan dolgozunk” diát. `sx_agenda` új, elhagyható `rlab` paramétert kapott; `sx_theory` példadoboza elhagyható. A promptdoboz magassága a 4-6. diasorban is `64vh`. `task_index` a 3-6. alkalomnál 3. A `close_slide` a 4. alkalomnál a mai 5. alkalomra mutat.
 - A régi `STEPS`, `SUB`, `PROMPTS`, `INLINE` és `TOOLS` a 4-6. alkalomnál nincs használatban; a `TIPS[4-6]` változatlanul megy.
 - Verziók: 1. diasor v1.9, 2. diasor v2.8, 3. diasor v3.1 (csak a felső sáv, a közös CSS és a 3. diasor zárásán a dátum változott), 4. diasor v4.0, 5. diasor v5.0, 6. diasor v6.0, kezdőlap v1.7, mind 2026. december 2.
+- Oktatói kérés, 2026. december 2. délután: ahol eszközt nevezünk meg, ott a Claude mellett a ChatGPT és a Gemini is szerepeljen. Márkaasszisztens: Claude-projekt, ChatGPT-projekt vagy Gemini Gem. Artifact mellett: ChatGPT-ben vagy Geminiben Canvas. Deck: Claude Slides, Gemini Canvas (Google Slidesba exportálható) vagy PPTX. A promptokban „artifactként vagy Canvasban”. A 3. diasor eszközmegnevezései is így változtak (`content.py` S3 feladatok, `build.py` `s3_recap`). Verziók ezután: 3. diasor v3.2, 4. v4.1, 5. v5.1, 6. v6.1.
 - Még nincs átvezetve: a hallgatói feladatleírás (Claude-dokumentum) 4-6. alkalma.
 
 ---

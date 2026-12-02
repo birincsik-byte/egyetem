@@ -962,11 +962,11 @@ def s3_recap():
                    ("The brand's logo", "You have it; you do not design a new one. Download it in good quality from the brand's official site."),
                    ('A folder for the semester', "Save today's images, links and the PDF here.")])[l]
         tools = L([('Képekhez', 'Képgeneráló, például ChatGPT vagy Gemini. Az ingyenes csomagban a képgenerálás korlátozott, ezért előbb a promptot csiszold.'),
-                   ('Sablonokhoz, bannerhez, kézikönyvhöz', 'Claude Design, Claude artifact vagy Canva.'),
-                   ('Szöveghez', 'Claude vagy ChatGPT. Minden kis feladat új chatben indul, a legfrissebb briefeddel.')],
+                   ('Sablonokhoz, bannerhez, kézikönyvhöz', 'Claude Design, Claude artifact, ChatGPT vagy Gemini Canvas, vagy Canva.'),
+                   ('Szöveghez', 'Claude, ChatGPT vagy Gemini. Minden kis feladat új chatben indul, a legfrissebb briefeddel.')],
                   [('For images', 'An image generator, for example ChatGPT or Gemini. Image generation is limited on the free plan, so polish the prompt first.'),
-                   ('For templates, banners and the guide', 'Claude Design, Claude artifact or Canva.'),
-                   ('For text', 'Claude or ChatGPT. Every small task starts in a new chat, with your latest brief.')])[l]
+                   ('For templates, banners and the guide', 'Claude Design, Claude artifact, ChatGPT or Gemini Canvas, or Canva.'),
+                   ('For text', 'Claude, ChatGPT or Gemini. Every small task starts in a new chat, with your latest brief.')])[l]
         li = lambda xs: ''.join('<li><b>%s</b>%s</li>' % (a, b) for a, b in xs)
         right = '<div><h3 class="lbl">%s</h3><ul class="bring">%s</ul><h3 class="lbl sp">%s</h3><ul class="bring">%s</ul></div>' % (
             'Ma ezzel jössz' if l == 'hu' else 'Bring this today', li(bring),
