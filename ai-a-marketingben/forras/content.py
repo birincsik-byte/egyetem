@@ -2013,3 +2013,13 @@ S5_THEORY['deck']['lead'] = L('A tenderdeck az ügyfélnek szól: miért ezt a k
 # 10:28: verzióemelés a 10:23-as változás miatt.
 VER_KIVETEL[5] = ('v5.3 · 2026. december 3.', 'v5.3 · 3 December 2026')
 VER_KIVETEL[6] = ('v6.3 · 2026. december 3.', 'v6.3 · 3 December 2026')
+# 10:30, oktatói kérés: mindenkinél a kampány célja az új márka bevezetése a piacra, indulás 2027. január 1.
+DECK_OUTLINE_INFO['lead'] = L('A deck összefoglalja, mire jutottál az eddigi alkalmakon. A kampány célja mindenkinél ugyanaz: az új márka bevezetése a piacra, indulás 2027. január 1. Ettől tervezz. A készítés története a 6. alkalomon kerül a végére.',
+                              'The deck sums up what you arrived at in the sessions so far. The goal of the campaign is the same for everyone: launching the new brand on the market, starting 1 January 2027. Plan from that date. The making-of goes at the end in session 6.')
+DECK_WHY[6] = (L('Kampánycél és fő üzenet', 'Objective and key message'),
+               L('Az új márka bevezetése a piacra, indulás 2027. január 1. Mellé szám, határidő és a fő üzenet egy mondatban.', 'Launching the new brand on the market, starting 1 January 2027. With a number, a deadline and the key message in one sentence.'),
+               L('Ehhez mérjük, sikerült-e.', 'This is what we measure success against.'))
+DECK_WHY[8] = (L('A bevezetés menete', 'How the launch runs'),
+               L('Teaser, launch, sustain idővonalon, a 2027. január 1-jei indulástól.', 'Teaser, launch, sustain on a timeline, from the 1 January 2027 start.'),
+               L('Mikor mi történik.', 'What happens when.'))
+VER_KIVETEL[5] = ('v5.4 · 2026. december 3.', 'v5.4 · 3 December 2026')
