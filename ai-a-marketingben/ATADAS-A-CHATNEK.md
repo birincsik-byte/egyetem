@@ -37,7 +37,8 @@ Oktatói kérés, 2026. december 3. reggel: a deck összefoglaló arról, mire j
 - A 14 dia: 1. Címlap, 2. A feladat, 3. Piac és verseny, 4. Márkaplatform, 5. Célcsoport, 6. Személyiség és arculat, 7. Kampánycél és fő üzenet, 8. Insight, big idea, szlogen, 9. A bevezetés menete, 10. Kulcsvizuálok, 11. Posztok, bannerek, hírlevél, 12. Weboldal és spot, 13. Médiamix és büdzsé, 14. Miért ez a kampány nyer. A készítés története a 6. alkalomon kerül a végére.
 - 5. diasor: 5 kis feladat (kulcsszavak, weboldalterv, weboldal, spot, bannerek). A deckvázlat- és decképítő feladat kikerült (a `DECK_OUTLINE` adat a `content.py`-ban maradt, de nincs használatban).
 - Oktatói kérés, 10:23: az élő 20 diás változat 12. diája („A tenderdeck: egy dia, egy gondolat”) marad, közvetlenül utána jön „A deck váza: 14 dia”, a többi deckes dia törölve; az AI-próba (rehearsal) sehol nem kell. Az 5. diasor így 17 dia: 1-11. változatlan, 12. „A tenderdeck: egy dia, egy gondolat” (a bevezetője 14 diát mond), 13. „A deck váza: 14 dia”, 14-16. tippek, 17. zárás. A „Próba az AI-jal” feladat és elmélete törölve; a „A tenderdeck” tippdiáról kikerült „A próba a decket javítja” és a „Mérd le az időt”.
-- 6. diasor (v6.2, 12 dia): 3 kis feladat: a készítés története; utolsó simítás és export; hangos próba (a szóvivői vázlat legfeljebb 19 dia).
+- Verziók a 10:23-as változás után: 5. diasor v5.3, 6. diasor v6.3, 2026. december 3.
+- 6. diasor (12 dia): 3 kis feladat: a készítés története; utolsó simítás és export; hangos próba (a szóvivői vázlat legfeljebb 19 dia).
 - `DELIV[5]`: „a 14 diás tenderdeck”. A közös CSS bővült (`.olg`, `.olt`), ezért az 1-4. diasor és a kezdőlap fájlja is újragenerálódott, a látható tartalmuk nem változott.
 
 ---

@@ -2010,3 +2010,6 @@ S5_SLIDES.remove(('outline',))
 S5_SLIDES.extend([('th', 'deck'), ('outline',)])
 S5_THEORY['deck']['lead'] = L('A tenderdeck az ügyfélnek szól: miért ezt a kampányt válassza. 14 dia az 5 blokk szerint, a 6. alkalomon a végére kerül a készítés története.',
                               'The pitch deck speaks to the client: why they should choose this campaign. 14 slides in the 5 blocks; in session 6 the making-of goes at the end.')
+# 10:28: verzióemelés a 10:23-as változás miatt.
+VER_KIVETEL[5] = ('v5.3 · 2026. december 3.', 'v5.3 · 3 December 2026')
+VER_KIVETEL[6] = ('v6.3 · 2026. december 3.', 'v6.3 · 3 December 2026')
