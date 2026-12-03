@@ -1989,3 +1989,24 @@ S5_TASKS[5]['doc'] = S5_TASKS[5]['out'] = L('Végleges bannerek: a mappádba. Ut
 # 10:08: a váz a diasor legvégére kerül, a zárás után.
 S5_SLIDES.remove(('outline',))
 SPEC[5]['outline_last'] = True
+
+# 10:23, oktatói kérés: a deck leírása közvetlenül a feladatok után jön (12. dia), az AI-próba (rehearsal) nem kell.
+SPEC[5]['outline_last'] = False
+S5_SLIDES.append(('outline',))
+S6_TASKS.clear()
+S6_TASKS.update({1: _S6_OLD[1], 2: _S6_OLD[2], 3: _S6_OLD[3]})
+S6_NEED.clear()
+S6_NEED.update({1: _N6_OLD[1], 2: _N6_OLD[2], 3: _N6_OLD[3]})
+S6_SLIDES[:] = [('agenda',), ('th', 'story'), ('task', 1), ('task', 2), ('task', 3), ('info', 'run'), ('info', 'talk')]
+S6_TILES[:] = [L('A készítés története', 'The making-of'), L('Utolsó simítás', 'Final touches'), L('Hangos próba', 'Rehearsal out loud'), L('Bemutató', 'Presentation')]
+SPEC[6]['lead'] = L('Az első órában három kis feladattal befejezed a decket: a végére kerül a készítés története. Utána jönnek a bemutatók, a végén pedig közösen átbeszéljük, mit tanultunk.',
+                    'In the first hour you finish the deck with three small tasks: the making-of goes at the end. Then come the presentations, and at the end we discuss together what we learned.')
+SPEC[6]['rhythm'] = L([('Készítés története', '3-5 dia a naplódból, a 14 dia után.'), ('Utolsó simítás', 'Átnézés a tegnapi prezentációs óra szempontjai szerint, aztán export.'), ('Hangos próba', 'Egyszer, órával, 15-20 perc.'), ('Bemutató', 'Mindenki előtt, utána kérdések és közös átbeszélés.')],
+                      [('The making-of', '3-5 slides from your log, after the 14 slides.'), ('Final touches', "A review along the points of yesterday's presentation lecture, then export."), ('Rehearsal out loud', 'Once, with a clock, 15-20 minutes.'), ('Presentation', 'In front of everyone, then questions and a joint discussion.')])
+for _t5, _tips5 in TIPS[5]:
+    _tips5[:] = [x for x in _tips5 if x[0]['hu'] not in ('A próba a decket javítja', 'Mérd le az időt')]
+# 10:23 (második üzenet): az élő 20 diás változat 12. diája („A tenderdeck: egy dia, egy gondolat”) marad, utána jön a deck leírása; a többi deckes dia törölve.
+S5_SLIDES.remove(('outline',))
+S5_SLIDES.extend([('th', 'deck'), ('outline',)])
+S5_THEORY['deck']['lead'] = L('A tenderdeck az ügyfélnek szól: miért ezt a kampányt válassza. 14 dia az 5 blokk szerint, a 6. alkalomon a végére kerül a készítés története.',
+                              'The pitch deck speaks to the client: why they should choose this campaign. 14 slides in the 5 blocks; in session 6 the making-of goes at the end.')
