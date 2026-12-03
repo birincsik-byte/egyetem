@@ -28,6 +28,19 @@ Ebből származik a kezdőlap gombjainak és a felső sáv elemeinek állapota i
 
 ---
 
+## 2026. december 3.: a deck 14 diás váza az 5. alkalom végén
+
+Oktatói kérés, 2026. december 3. reggel: a deck összefoglaló arról, mire jutottak a hallgatók az eddigi alkalmakon, 10-15 diában; a mai (5.) alkalom utolsó feladata a deck összeállítása. Az 5. diasort a hallgatók még nem látták, ezért felülírható volt. A változás a `content.py` végén van, a „2026. december 3. reggel” fejléc alatt.
+
+- Oktatói pontosítás, 10:07-10:08: a dián csak az legyen, mit tartalmazzon a deck és miért; nincs kártya, nincs prompt; a dia az 5. diasor legvégére kerül. Ezért nincs külön deckvázlat- és decképítő feladat.
+- Új adat: `DECK_WHY` (14 sor: dia, mit tartalmaz, miért) és `DECK_OUTLINE_INFO`. A `build.py` `sx_outline` függvénye egyszerű táblázatként rajzolja (`.olt` CSS), a `SPEC[5]['outline_last']` teszi a zárás utánra.
+- A 14 dia: 1. Címlap, 2. A feladat, 3. Piac és verseny, 4. Márkaplatform, 5. Célcsoport, 6. Személyiség és arculat, 7. Kampánycél és fő üzenet, 8. Insight, big idea, szlogen, 9. A bevezetés menete, 10. Kulcsvizuálok, 11. Posztok, bannerek, hírlevél, 12. Weboldal és spot, 13. Médiamix és büdzsé, 14. Miért ez a kampány nyer. A készítés története a 6. alkalomon kerül a végére.
+- 5. diasor (v5.2, 16 dia): 5 kis feladat (kulcsszavak, weboldalterv, weboldal, spot, bannerek), utána tippek, zárás, és utolsóként „A deck váza: 14 dia”. A régi „A tenderdeck: egy dia, egy gondolat” elmélet, a deckvázlat- és decképítő feladat kikerült (a `DECK_OUTLINE` adat a `content.py`-ban maradt, de nincs használatban). A „Próba az AI-jal” feladat és elmélete átkerült a 6. alkalomra.
+- 6. diasor (v6.2, 14 dia): 4 kis feladat: a készítés története; próba az AI-jal; utolsó simítás és export; hangos próba (a szóvivői vázlat legfeljebb 19 dia).
+- `DELIV[5]`: „a 14 diás tenderdeck”. A közös CSS bővült (`.olg`, `.olt`), ezért az 1-4. diasor és a kezdőlap fájlja is újragenerálódott, a látható tartalmuk nem változott.
+
+---
+
 ## 2026. december 2.: a 4., 5. és 6. alkalom a 3. alkalom mintájára
 
 A változás a generátorban készült (`forras/content.py`, `forras/build.py`), nem kézzel; a hét HTML ebből lett újragenerálva. Az új rész a `content.py` végén van, a „4-6. alkalom” fejléc alatt.

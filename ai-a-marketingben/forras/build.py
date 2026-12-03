@@ -292,6 +292,17 @@ ol.ag b{display:block;font-weight:600;line-height:1.25}
 ol.ag em{display:block;font-style:normal;color:var(--ink-soft);font-size:var(--t-sm);line-height:1.3}
 ol.ag .mm{font-size:var(--t-sm);color:var(--ink-soft);white-space:nowrap}
 .thg{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:1vw 1.4vw;max-width:88em;margin-top:.9em}
+.olt{border-collapse:collapse;width:100%;max-width:92em;margin-top:.6em;font-size:var(--t-sm)}
+.olt th{text-align:left;font-weight:600;color:var(--soft);padding:.2em .8em .35em 0;border-bottom:1px solid var(--line)}
+.olt td{padding:.28em .8em .28em 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.25}
+.olt td:first-child{white-space:nowrap;font-weight:600}
+.olt td b{color:var(--cobalt);margin-right:.2em}
+.olg{display:grid;grid-template-columns:repeat(3,1fr);gap:1vw 1.4vw;max-width:92em;margin-top:.9em}
+.olg .card h3{font-size:1.05em;margin-bottom:.3em}
+.olg ol{margin:0;padding:0;list-style:none}
+.olg li{font-size:var(--t-sm);margin:.25em 0;line-height:1.3}
+.olg li b{color:var(--cobalt);margin-right:.35em}
+.olg li small{color:var(--soft);margin-left:.35em;white-space:nowrap}
 .tk .prompt pre{font-size:max(.86rem,18px)}
 .thg .card h3{font-size:1.12em}
 .thg .card p{font-size:var(--t-sm)}
@@ -1054,6 +1065,15 @@ def sx_info(n, key):
     body = {l: '<div class="thg">%s</div>' % ''.join('<div class="card%s"><h3>%s</h3><p>%s</p></div>' % (' alt' if q % 2 else '', a[l], b[l]) for q, (a, b) in enumerate(t['items'])) for l in LANGS}
     return j(kicker('A bemutató', 'The presentation', sess_lt(n)), tag('h2', t['t'], 'wide'), tag('p', t['lead'], 'lead'), body)
 
+def sx_outline(n):
+    O = SPEC[n]['outline']
+    body = {}
+    for l in LANGS:
+        head = '<tr>%s</tr>' % ''.join('<th>%s</th>' % c[l] for c in O['cols'])
+        rows = ''.join('<tr><td><b>%d.</b> %s</td><td>%s</td><td>%s</td></tr>' % (q + 1, t[l], w[l], y[l]) for q, (t, w, y) in enumerate(DECK_WHY))
+        body[l] = '<table class="olt">%s%s</table>' % (head, rows)
+    return j(kicker('A deck', 'The deck', sess_lt(n)), tag('h2', O['t'], 'wide'), tag('p', O['lead'], 'lead'), body)
+
 def sessionx_slides(n):
     S = SPEC[n]
     out = [sx_recap(n)]
@@ -1064,6 +1084,8 @@ def sessionx_slides(n):
             out.append(sx_how(n))
         elif it[0] == 'th':
             out.append(sx_theory(n, it[1]))
+        elif it[0] == 'outline':
+            out.append(sx_outline(n))
         elif it[0] == 'info':
             out.append(sx_info(n, it[1]))
         else:
@@ -1072,7 +1094,7 @@ def sessionx_slides(n):
 
 def deck_slides(n):
     if n in (4, 5, 6):
-        return [title_slide(n)] + sessionx_slides(n) + tips_slides(n) + [close_slide(n)]
+        return [title_slide(n)] + sessionx_slides(n) + tips_slides(n) + [close_slide(n)] + ([sx_outline(n)] if SPEC[n].get('outline_last') else [])
     if n == 3:
         return [title_slide(3)] + session3_slides() + tips_slides(3) + [close_slide(3)]
     if n == 2:

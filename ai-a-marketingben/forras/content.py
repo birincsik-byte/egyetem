@@ -1848,3 +1848,144 @@ SPEC[6] = dict(tasks=S6_TASKS, theory=S6_THEORY, need=S6_NEED, ex=EXAMPLE6, slid
                reslab=L('Eredmény, a deckbe:', 'Output, into the deck:'),
                tipnote=L('Készítsd el most új chatben ezzel a prompttal.', 'Make it now in a new chat with this prompt.'),
                recap=S6_RECAP)
+
+# ======================================================================
+# 2026. december 3. reggel, oktatói kérés: a mai (5.) alkalom utolsó feladata a deck összeállítása,
+# 14 diás vázzal, ami összefoglalja, mire jutottak az 1-5. alkalmon. Az AI-próba átkerül a 6. alkalomra.
+# ======================================================================
+VER_KIVETEL[5] = ('v5.2 · 2026. december 3.', 'v5.2 · 3 December 2026')
+VER_KIVETEL[6] = ('v6.2 · 2026. december 3.', 'v6.2 · 3 December 2026')
+DELIV[5] = L('Kulcsszólista, weboldal link, spot link, szlogenes bannerek, a 14 diás tenderdeck.',
+             'Keyword list, website link, spot link, banners with the slogan, the 14-slide pitch deck.')
+
+DECK_OUTLINE = [
+ (L('Bevezetés', 'Introduction'), [
+   (L('Címlap', 'Title slide'), L('Logó, az új kategória, a kampányszlogen.', 'Logo, the new category, the campaign slogan.'), '1, 4'),
+   (L('A feladat', 'The brief'), L('Mi lenne, ha a márka az új kategóriában indulna, és mit visz át a kiinduló márkából.', 'What if the brand launched in the new category, and what it carries over from the source brand.'), '1'),
+   (L('Piac és verseny', 'Market and competition'), L('Az 5 versenytárs egy táblában, és hol a rés.', 'The 5 competitors in one table, and where the gap is.'), '1')]),
+ (L('Stratégia', 'Strategy'), [
+   (L('Márkaplatform', 'Brand platform'), L('Pozicionálás, ígéret, 3 érték, árszint.', 'Positioning, promise, 3 values, price level.'), '2'),
+   (L('Célcsoport', 'Audience'), L('A két persona, és mit tanultál az interjúból.', 'The two personas, and what you learned from the interview.'), '2'),
+   (L('Személyiség és arculat', 'Personality and identity'), L('Hangnem, színek, betűk, képi világ.', 'Tone of voice, colours, type, imagery.'), '2, 3')]),
+ (L('Kampánykoncepció', 'Campaign concept'), [
+   (L('Kampánycél és fő üzenet', 'Objective and key message'), L('Szám, határidő, egy mondat.', 'A number, a deadline, one sentence.'), '4'),
+   (L('Insight, big idea, szlogen', 'Insight, big idea, slogan'), L('És hogy mit mondtak rá a personák.', 'And what the personas said about it.'), '4'),
+   (L('A bevezetés menete', 'How the launch runs'), L('Teaser, launch, sustain idővonalon.', 'Teaser, launch, sustain on a timeline.'), '4')]),
+ (L('Kreatív bemutató', 'Creative showcase'), [
+   (L('Kulcsvizuálok', 'Key visuals'), L('Plakát, csomagolás vagy termék.', 'Billboard, packaging or product.'), '3'),
+   (L('Posztok, bannerek, hírlevél', 'Posts, banners, newsletter'), L('A kész darabok.', 'The finished pieces.'), '3, 4, 5'),
+   (L('Weboldal és spot', 'Website and spot'), L('Képernyőkép és link.', 'Screenshot and link.'), '5')]),
+ (L('Csatornák', 'Channels'), [
+   (L('Médiamix és büdzsé', 'Media mix and budget'), L('Paid, earned, owned, százalékok, KPI-k, kulcsszavak.', 'Paid, earned, owned, percentages, KPIs, keywords.'), '4, 5')]),
+ (L('Zárás', 'Close'), [
+   (L('Miért ez a kampány nyer', 'Why this campaign wins'), L('Három mondat és a szlogen.', 'Three sentences and the slogan.'), '')]),
+]
+DECK_OUTLINE_INFO = dict(
+    t=L('A deck váza: 14 dia', 'The deck outline: 14 slides'),
+    lead=L('A deck összefoglalja, mire jutottál az eddigi alkalmakon. Egy dia, egy gondolat, a dia címe maga az állítás. A készítés története a 6. alkalomon kerül a végére.',
+           'The deck sums up what you arrived at in the sessions so far. One slide, one idea, the slide title is the statement itself. The making-of goes at the end in session 6.'),
+    sess=L('alkalom', 'session'))
+
+def _outline_text(l):
+    out, k = [], 0
+    for blk, rows in DECK_OUTLINE:
+        for t, w, s in rows:
+            k += 1
+            out.append('%d. %s: %s' % (k, t[l], w[l][:1].lower() + w[l][1:]))
+    return '\n'.join(out)
+_OL_HU, _OL_EN = _outline_text('hu'), _outline_text('en')
+
+S5_TASKS[6] = _t(L('A deck vázlata', 'The deck outline'), 15,
+       L('Új chatben a briefedből írasd meg a 14 dia vázlatát, pontosan a váz szerint. Minden dia címe egy állítás, alatta legfeljebb 3 sor és az, hogy melyik eredményed kerül rá.',
+         'In a new chat, have the outline of the 14 slides written from your brief, exactly following the outline. Every slide title is a statement, with at most 3 lines underneath and which of your outputs goes on it.'),
+       L('6. A deck vázlata, 14 dia', '6. The deck outline, 14 slides'),
+       _p(L('Te most egy ügynökség új üzleti igazgatója vagy, aki tendereket nyer.', 'You are now the new business director of an agency who wins pitches.'), _B5,
+          L('A [márka] órai játékban [új kategória] lett, és a bevezető kampányával tenderen indulunk. A briefből írd meg a tenderdeck vázlatát pontosan ebben a 14 diában:\n' + _OL_HU + '\nMinden dia címe egy teljes állítás legyen. Csak a briefből dolgozz, és ha valami hiányzik, írd a HIÁNYZIK sorba.\n\nCsak ezt add vissza:\nDIA 1-14, mindegyiknél: CÍM (állítás) · TARTALOM (legfeljebb 3 sor) · MELYIK EREDMÉNYEM KERÜL RÁ\nHIÁNYZIK: …',
+            'In a classroom game, [brand] has become a [new category], and we are entering a pitch with its launch campaign. From the brief, write the pitch deck outline in exactly these 14 slides:\n' + _OL_EN + '\nEvery slide title should be a full statement. Only work from the brief, and if anything is missing, put it in the MISSING line.\n\nReturn only this:\nSLIDE 1-14, each with: TITLE (statement) · CONTENT (at most 3 lines) · WHICH OF MY OUTPUTS GOES ON IT\nMISSING: …')),
+       L('Hogyan épül fel egy jó tenderprezentáció, és mitől lesz egy dia címe erős?', 'How is a good pitch presentation built, and what makes a slide title strong?'))
+S5_TASKS[7] = _t(L('A deck összeállítása', 'Putting the deck together'), 30,
+       L('A vázlatból építsd meg a 14 diát Claude Slidesban, Geminiben Canvasban (Google Slidesba exportálható), vagy PPTX fájlként, például ChatGPT-vel. Tedd rá a képeidet és a linkjeidet.',
+         'Build the 14 slides from the outline in Claude Slides, in Gemini in Canvas (it exports to Google Slides), or as a PPTX file, for example with ChatGPT. Put your images and links on it.'),
+       L('A tenderdeck: link vagy fájl a mappádba. Ezzel jössz a 6. alkalomra, 2026. december 10-én.', 'The pitch deck: a link or a file into your folder. You bring it to session 6, on 10 December 2026.'),
+       _p(L('Te most prezentációtervező vagy.', 'You are now a presentation designer.'), _B5,
+          L('Csatoltam a logót, a kulcsvizuálokat, a posztokat és a bannereket. A briefben lévő 14 diás vázlatból készíts tenderdecket a [márka] márkának, ami órai játékban [új kategória] lett. A dia címe és tartalma pontosan a vázlat szerint legyen, a márka színeivel és betűivel. Egy dián egy gondolat, kevés szöveg, nagy képek. Ahol a weboldal vagy a spot jön, tegyél képernyőképet és linket. Ne tegyél hozzá új diát.\n\nA deck után röviden add vissza:\nDIÁK: 1-14\nAMIT MÉG CSERÉLNI KELL: …',
+            "I have attached the logo, the key visuals, the posts and the banners. From the 14-slide outline in the brief, make a pitch deck for [brand], which in a classroom game has become a [new category]. The slide titles and content should follow the outline exactly, in the brand's colours and type. One idea per slide, little text, big images. Where the website or the spot comes, put a screenshot and a link. Do not add new slides.\n\nAfter the deck, briefly return:\nSLIDES: 1-14\nSTILL TO BE SWAPPED: …")),
+       L('Mennyi szöveg legyen egy prezentációs dián, és hogyan mutassak be egy weboldalt vagy egy videót egy deckben?', 'How much text should a presentation slide have, and how do I show a website or a video in a deck?'),
+       files=True)
+_S5_REHEARSAL = S5_TASKS.pop(8)
+S5_NEED.pop(8, None)
+S5_NEED[6] = [_N5_CPACK, _N4_BRIEF]
+S5_SLIDES[:] = [('agenda',), ('th', 'seo'), ('task', 1),
+                ('th', 'web'), ('task', 2), ('task', 3),
+                ('th', 'spot'), ('task', 4), ('task', 5),
+                ('outline',), ('task', 6), ('task', 7)]
+S5_TILES[:] = [L('Kulcsszavak', 'Keywords'), L('Weboldal', 'Website'), L('Spot', 'Spot'), L('Bannerek', 'Banners'), L('A deck váza', 'Deck outline'), L('A deck', 'The deck')]
+SPEC[5]['outline'] = DECK_OUTLINE_INFO
+SPEC[5]['rhythm'] = L([('Rövid elmélet', 'Mi ez, és mire jó, a LEGO Bank példáján.'), ('Új chat', 'Szerep, brief, prompt. 10-30 perc.'), ('Link a mappába', 'A weboldal, a spot és a deck linkje a mappádba és a briefed aljára.'), ('A végén a deck', 'Az utolsó két feladatban a 14 diás vázra összerakod, mire jutottál.')],
+                      [('Short theory', 'What it is and what it is for, with the LEGO Bank example.'), ('New chat', 'Role, brief, prompt. 10-30 minutes.'), ('Link into the folder', 'The links to the website, the spot and the deck go into your folder and at the bottom of your brief.'), ('The deck at the end', 'In the last two tasks you put together what you arrived at, on the 14-slide outline.')])
+SPEC[5]['lead'] = L('A második részben elkészül a weboldal és a spot, a végén pedig összerakod a tenderdecket: 14 dia arról, mire jutottál az eddigi alkalmakon.',
+                    'In the second part the website and the spot get made, and at the end you put together the pitch deck: 14 slides on what you arrived at in the sessions so far.')
+S5_RECAP['today'] = L('Most ebből építünk: elkészül a weboldal és a spot, és a végén összerakod a tenderdecket, amit 2026. december 10-én bemutatsz.',
+                      'Now we build from this: the website and the spot get made, and at the end you put together the pitch deck you present on 10 December 2026.')
+
+# 6. alkalom: a próba az AI-jal ide kerül, 2. feladatnak
+S6_THEORY['pitch'] = S5_THEORY['pitch']
+_S5_REHEARSAL['doc'] = _S5_REHEARSAL['out'] = L('A javított deck', 'The improved deck')
+_S5_REHEARSAL['what'] = L('Új chatben töltsd fel a decket, és az AI legyen az ügyfél marketingigazgatója: 5 kemény kérdés egyenként. Válaszolj mindegyikre, és javítsd a decket, ahol hiányos.',
+                          "In a new chat, upload the deck, and the AI plays the client's marketing director: 5 tough questions one by one. Answer each, and fix the deck where something is missing.")
+_S6_OLD = dict(S6_TASKS)
+S6_TASKS.clear()
+S6_TASKS.update({1: _S6_OLD[1], 2: _S5_REHEARSAL, 3: _S6_OLD[2], 4: _S6_OLD[3]})
+S6_TASKS[4]['p'] = {k: v.replace('DIA 1-25', 'DIA 1-19').replace('SLIDE 1-25', 'SLIDE 1-19') for k, v in S6_TASKS[4]['p'].items()}
+_N6_OLD = dict(S6_NEED)
+S6_NEED.clear()
+S6_NEED.update({1: _N6_OLD[1], 2: [_N6_DECK], 3: _N6_OLD[2], 4: _N6_OLD[3]})
+S6_SLIDES[:] = [('agenda',), ('th', 'story'), ('task', 1), ('th', 'pitch'), ('task', 2), ('task', 3), ('task', 4), ('info', 'run'), ('info', 'talk')]
+S6_TILES[:] = [L('A készítés története', 'The making-of'), L('Próba az AI-jal', 'Rehearsal with the AI'), L('Utolsó simítás', 'Final touches'), L('Hangos próba', 'Rehearsal out loud'), L('Bemutató', 'Presentation')]
+S6_RECAP['done'] = L(['Megírtad a kampányt: brief, big idea, szlogen, koncepció, médiaterv.',
+                      'Elkészültek a szövegek, a posztok és a hírlevél.',
+                      'Megépült a weboldal és az animált spot.',
+                      'Összeraktad a 14 diás tenderdecket.'],
+                     ['You wrote the campaign: brief, big idea, slogan, concept, media plan.',
+                      'The copy, the posts and the newsletter got made.',
+                      'The website and the animated spot got built.',
+                      'You put together the 14-slide pitch deck.'])
+SPEC[6]['lead'] = L('Az első órában négy kis feladattal befejezed a decket: a végére kerül a készítés története, és az AI-jal kipróbálod. Utána jönnek a bemutatók, a végén pedig közösen átbeszéljük, mit tanultunk.',
+                    'In the first hour you finish the deck with four small tasks: the making-of goes at the end, and you try it out with the AI. Then come the presentations, and at the end we discuss together what we learned.')
+SPEC[6]['rhythm'] = L([('Készítés története', '3-5 dia a naplódból, a 14 dia után.'), ('Próba az AI-jal', 'Az AI az ügyfél, 5 kemény kérdés.'), ('Simítás és próba', 'Átnézés, export, egyszer hangosan, órával.'), ('Bemutató', 'Mindenki előtt, utána kérdések és közös átbeszélés.')],
+                      [('The making-of', '3-5 slides from your log, after the 14 slides.'), ('Rehearsal with the AI', 'The AI is the client, 5 tough questions.'), ('Polish and rehearse', 'Review, export, once out loud, with a clock.'), ('Presentation', 'In front of everyone, then questions and a joint discussion.')])
+
+# 2026. december 3., 10:07, oktatói kérés: a deck diája csak azt mondja meg, mit tartalmazzon a deck és miért.
+# Nincs kártya, nincs prompt: a deckvázlat- és decképítő feladat kikerül, a váz egyszerű táblázat.
+DECK_WHY = [
+ (L('Címlap', 'Title slide'), L('Logó, az új kategória, a kampányszlogen.', 'Logo, the new category, the campaign slogan.'), L('Az első pillanatban kiderül, kiről és miről szól.', 'It is clear from the first moment who and what it is about.')),
+ (L('A feladat', 'The brief'), L('Mi lenne, ha a márka az új kategóriában indulna, és mit visz át a kiinduló márkából.', 'What if the brand launched in the new category, and what it carries over from the source brand.'), L('Ez a kiindulópont, erre épül minden.', 'This is the starting point; everything builds on it.')),
+ (L('Piac és verseny', 'Market and competition'), L('Az 5 versenytárs egy táblában, és hol a rés.', 'The 5 competitors in one table, and where the gap is.'), L('Megmutatja, miért van helye a márkának.', 'It shows why there is room for the brand.')),
+ (L('Márkaplatform', 'Brand platform'), L('Pozicionálás, ígéret, 3 érték, árszint.', 'Positioning, promise, 3 values, price level.'), L('Ebből derül ki, mit képvisel a márka.', 'It shows what the brand stands for.')),
+ (L('Célcsoport', 'Audience'), L('A két persona, és mit tanultál az interjúból.', 'The two personas, and what you learned from the interview.'), L('Kinek szól, és honnan tudjuk, mi fontos neki.', 'Who it is for, and how we know what matters to them.')),
+ (L('Személyiség és arculat', 'Personality and identity'), L('Hangnem, színek, betűk, képi világ.', 'Tone of voice, colours, type, imagery.'), L('Ettől lesz felismerhető.', 'This makes it recognisable.')),
+ (L('Kampánycél és fő üzenet', 'Objective and key message'), L('Szám, határidő, egy mondat.', 'A number, a deadline, one sentence.'), L('Ehhez mérjük, sikerült-e.', 'This is what we measure success against.')),
+ (L('Insight, big idea, szlogen', 'Insight, big idea, slogan'), L('És hogy mit mondtak rá a personák.', 'And what the personas said about it.'), L('Ez a kampány gondolata.', 'This is the idea of the campaign.')),
+ (L('A bevezetés menete', 'How the launch runs'), L('Teaser, launch, sustain idővonalon.', 'Teaser, launch, sustain on a timeline.'), L('Mikor mi történik.', 'What happens when.')),
+ (L('Kulcsvizuálok', 'Key visuals'), L('Plakát, csomagolás vagy termék.', 'Billboard, packaging or product.'), L('Így néz ki a kampány.', 'This is how the campaign looks.')),
+ (L('Posztok, bannerek, hírlevél', 'Posts, banners, newsletter'), L('A kész darabok.', 'The finished pieces.'), L('Megmutatják, hogy a gondolat működik a gyakorlatban.', 'They show that the idea works in practice.')),
+ (L('Weboldal és spot', 'Website and spot'), L('Képernyőkép és link.', 'Screenshot and link.'), L('Ide érkezik, akit a kampány megszólított.', 'This is where the people the campaign reached arrive.')),
+ (L('Médiamix és büdzsé', 'Media mix and budget'), L('Paid, earned, owned, százalékok, KPI-k, kulcsszavak.', 'Paid, earned, owned, percentages, KPIs, keywords.'), L('Hol fut a kampány, és mennyiből.', 'Where the campaign runs, and on what budget.')),
+ (L('Miért ez a kampány nyer', 'Why this campaign wins'), L('Három mondat és a szlogen.', 'Three sentences and the slogan.'), L('Ezt viszi haza az ügyfél.', 'This is what the client takes home.')),
+]
+DECK_OUTLINE_INFO['lead'] = L('A deck összefoglalja, mire jutottál az eddigi alkalmakon. A készítés története a 6. alkalomon kerül a végére.',
+                              'The deck sums up what you arrived at in the sessions so far. The making-of goes at the end in session 6.')
+DECK_OUTLINE_INFO['cols'] = (L('Dia', 'Slide'), L('Mit tartalmaz', 'What it contains'), L('Miért', 'Why'))
+S5_TASKS.pop(6); S5_TASKS.pop(7)
+S5_NEED.pop(6, None); S5_NEED.pop(7, None)
+S5_SLIDES[:] = [('agenda',), ('th', 'seo'), ('task', 1),
+                ('th', 'web'), ('task', 2), ('task', 3),
+                ('th', 'spot'), ('task', 4), ('task', 5),
+                ('outline',)]
+S5_TILES[:] = [L('Kulcsszavak', 'Keywords'), L('Weboldal', 'Website'), L('Spot', 'Spot'), L('Bannerek', 'Banners'), L('A deck', 'The deck')]
+SPEC[5]['rhythm'] = L([('Rövid elmélet', 'Mi ez, és mire jó, a LEGO Bank példáján.'), ('Új chat', 'Szerep, brief, prompt. 10-30 perc.'), ('Link a mappába', 'A weboldal, a spot és a bannerek a mappádba és a briefed aljára.'), ('A végén a deck', 'Összerakod a 14 diát arról, mire jutottál.')],
+                      [('Short theory', 'What it is and what it is for, with the LEGO Bank example.'), ('New chat', 'Role, brief, prompt. 10-30 minutes.'), ('Link into the folder', 'The website, the spot and the banners go into your folder and at the bottom of your brief.'), ('The deck at the end', 'You put together the 14 slides on what you arrived at.')])
+S5_TASKS[5]['doc'] = S5_TASKS[5]['out'] = L('Végleges bannerek: a mappádba. Utána jön a deck.', 'Final banners: into your folder. Then comes the deck.')
+# 10:08: a váz a diasor legvégére kerül, a zárás után.
+S5_SLIDES.remove(('outline',))
+SPEC[5]['outline_last'] = True
