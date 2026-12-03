@@ -40,6 +40,8 @@ Oktatói kérés, 2026. december 3. reggel: a deck összefoglaló arról, mire j
 - Verziók a 10:23-as változás után: 5. diasor v5.3, 6. diasor v6.3, 2026. december 3.
 - Oktatói kérés, 10:30: a kampány célja mindenkinél az új márka bevezetése a piacra, indulás 2027. január 1., hogy a cél és az időzítés tiszta legyen. Bekerült „A deck váza” bevezetőjébe, a 7. (Kampánycél és fő üzenet) és a 9. (A bevezetés menete) sorba (`DECK_OUTLINE_INFO`, `DECK_WHY`). 5. diasor v5.4.
 - Oktatói kérés, 10:33: az 5. diasor zárásáról kikerült az „Előtte szerdán, 2026. december 9-én: Nóra: Prezentációkészítés” sor (`build.py` `close_slide`, csak az 5. alkalomnál). A `THEORY[6]` adat változatlan. 5. diasor v5.5.
+- Oktatói kérés, 10:38: „A deck váza” alá ajánlás került: minden kapcsolódó anyagot (videó, weboldal, hírlevél, egyéb doksi) linkeljenek be vagy ágyazzanak be a prezibe, lehet HTML-prezi vagy PPT is (`DECK_OUTLINE_INFO['note']`). Hogy elférjen, a dia bevezetője teljes szélességű (`.lead.olead`), a táblázat sorai sűrűbbek; a közös CSS miatt mind a hét fájl újragenerálódott, a többi dia tartalma nem változott. 5. diasor v5.6.
+- Oktatói kérés, 10:41: „A deck váza” dia teteje csak ennyi: „A deck összefoglalja, amit az eddigi alkalmakon csináltál. Cél: az új márka bevezetése a piacra. Indulás: 2027. január 1.” 5. diasor v5.7.
 - 6. diasor (12 dia): 3 kis feladat: a készítés története; utolsó simítás és export; hangos próba (a szóvivői vázlat legfeljebb 19 dia).
 - `DELIV[5]`: „a 14 diás tenderdeck”. A közös CSS bővült (`.olg`, `.olt`), ezért az 1-4. diasor és a kezdőlap fájlja is újragenerálódott, a látható tartalmuk nem változott.
 

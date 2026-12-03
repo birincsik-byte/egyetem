@@ -2025,3 +2025,13 @@ DECK_WHY[8] = (L('A bevezetés menete', 'How the launch runs'),
 VER_KIVETEL[5] = ('v5.4 · 2026. december 3.', 'v5.4 · 3 December 2026')
 # 10:33, oktatói kérés: az 5. diasor zárásáról kikerül a 2026. december 9-i elméleti óra sora (build.py close_slide).
 VER_KIVETEL[5] = ('v5.5 · 2026. december 3.', 'v5.5 · 3 December 2026')
+# 10:38, oktatói kérés: a deck vázához ajánlás, hogy minden kapcsolódó anyag be legyen linkelve vagy ágyazva.
+DECK_OUTLINE_INFO['note'] = L('Minden kapcsolódó anyagot linkelj be vagy ágyazz be a prezibe: videó, weboldal, hírlevél, egyéb doksi. Bemutatás közben ne kelljen máshol keresgélni. Ajánlás: lehet HTML-prezi vagy PPT is, a videót ott is beágyazhatod.',
+                              'Link or embed every related material in the deck: video, website, newsletter, other documents. You should not have to search elsewhere while presenting. A suggestion: it can be an HTML deck or a PPT too; you can embed the video there as well.')
+VER_KIVETEL[5] = ('v5.6 · 2026. december 3.', 'v5.6 · 3 December 2026')
+# 10:41, oktatói kérés: a dia teteje csak a cél és az indulás.
+DECK_OUTLINE_INFO['lead'] = L('Cél: az új márka bevezetése a piacra. Indulás: 2027. január 1.',
+                              'Goal: launching the new brand on the market. Launch: 1 January 2027.')
+VER_KIVETEL[5] = ('v5.7 · 2026. december 3.', 'v5.7 · 3 December 2026')
+DECK_OUTLINE_INFO['lead'] = L('A deck összefoglalja, amit az eddigi alkalmakon csináltál. Cél: az új márka bevezetése a piacra. Indulás: 2027. január 1.',
+                              'The deck sums up what you did in the sessions so far. Goal: launching the new brand on the market. Launch: 1 January 2027.')

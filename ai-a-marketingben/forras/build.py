@@ -292,9 +292,10 @@ ol.ag b{display:block;font-weight:600;line-height:1.25}
 ol.ag em{display:block;font-style:normal;color:var(--ink-soft);font-size:var(--t-sm);line-height:1.3}
 ol.ag .mm{font-size:var(--t-sm);color:var(--ink-soft);white-space:nowrap}
 .thg{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:1vw 1.4vw;max-width:88em;margin-top:.9em}
+.lead.olead{max-width:none}
 .olt{border-collapse:collapse;width:100%;max-width:92em;margin-top:.6em;font-size:var(--t-sm)}
 .olt th{text-align:left;font-weight:600;color:var(--soft);padding:.2em .8em .35em 0;border-bottom:1px solid var(--line)}
-.olt td{padding:.28em .8em .28em 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.25}
+.olt td{padding:.2em .8em .2em 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.25}
 .olt td:first-child{white-space:nowrap;font-weight:600}
 .olt td b{color:var(--cobalt);margin-right:.2em}
 .olg{display:grid;grid-template-columns:repeat(3,1fr);gap:1vw 1.4vw;max-width:92em;margin-top:.9em}
@@ -1072,7 +1073,7 @@ def sx_outline(n):
         head = '<tr>%s</tr>' % ''.join('<th>%s</th>' % c[l] for c in O['cols'])
         rows = ''.join('<tr><td><b>%d.</b> %s</td><td>%s</td><td>%s</td></tr>' % (q + 1, t[l], w[l], y[l]) for q, (t, w, y) in enumerate(DECK_WHY))
         body[l] = '<table class="olt">%s%s</table>' % (head, rows)
-    return j(kicker('A deck', 'The deck', sess_lt(n)), tag('h2', O['t'], 'wide'), tag('p', O['lead'], 'lead'), body)
+    return j(kicker('A deck', 'The deck', sess_lt(n)), tag('h2', O['t'], 'wide'), tag('p', O['lead'], 'lead olead'), body, *([tag('p', O['note'], 'note')] if O.get('note') else []))
 
 def sessionx_slides(n):
     S = SPEC[n]
