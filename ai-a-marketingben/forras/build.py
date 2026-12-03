@@ -606,7 +606,7 @@ def close_slide(n):
         th_d, th = THEORY[n+1]
         nxt = {l: ('<p class="lead">%s</p><p class="muted">%s</p>' % (
             ('Jövő csütörtökön, %s: %s.' % (RAG[nx['d']['hu']], nx['t']['hu'])) if l == 'hu' else ('Next Thursday, %s: %s.' % (nx['d']['en'], nx['t']['en'])),
-            (('Előtte szerdán, %s: ' % RAG[th_d['hu']]) if l == 'hu' else ('The day before, %s: ' % th_d['en'])) + ' · '.join(x[l] for x in th))) for l in LANGS}
+            '' if n == 5 else ((('Előtte szerdán, %s: ' % RAG[th_d['hu']]) if l == 'hu' else ('The day before, %s: ' % th_d['en'])) + ' · '.join(x[l] for x in th)))) for l in LANGS}
     else:
         nxt = tag('p', L('2026. december 16-án még két elméleti óra lesz: Nóra: Fogyasztói viselkedés · Jogi szabályozás és etika.',
                          'On 16 December 2026 there are two more lectures: Nóra: Consumer behaviour · Legal regulation and ethics.'), 'lead')

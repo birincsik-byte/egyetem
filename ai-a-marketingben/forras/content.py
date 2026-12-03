@@ -2023,3 +2023,5 @@ DECK_WHY[8] = (L('A bevezetés menete', 'How the launch runs'),
                L('Teaser, launch, sustain idővonalon, a 2027. január 1-jei indulástól.', 'Teaser, launch, sustain on a timeline, from the 1 January 2027 start.'),
                L('Mikor mi történik.', 'What happens when.'))
 VER_KIVETEL[5] = ('v5.4 · 2026. december 3.', 'v5.4 · 3 December 2026')
+# 10:33, oktatói kérés: az 5. diasor zárásáról kikerül a 2026. december 9-i elméleti óra sora (build.py close_slide).
+VER_KIVETEL[5] = ('v5.5 · 2026. december 3.', 'v5.5 · 3 December 2026')

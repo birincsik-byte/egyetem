@@ -39,6 +39,7 @@ Oktatói kérés, 2026. december 3. reggel: a deck összefoglaló arról, mire j
 - Oktatói kérés, 10:23: az élő 20 diás változat 12. diája („A tenderdeck: egy dia, egy gondolat”) marad, közvetlenül utána jön „A deck váza: 14 dia”, a többi deckes dia törölve; az AI-próba (rehearsal) sehol nem kell. Az 5. diasor így 17 dia: 1-11. változatlan, 12. „A tenderdeck: egy dia, egy gondolat” (a bevezetője 14 diát mond), 13. „A deck váza: 14 dia”, 14-16. tippek, 17. zárás. A „Próba az AI-jal” feladat és elmélete törölve; a „A tenderdeck” tippdiáról kikerült „A próba a decket javítja” és a „Mérd le az időt”.
 - Verziók a 10:23-as változás után: 5. diasor v5.3, 6. diasor v6.3, 2026. december 3.
 - Oktatói kérés, 10:30: a kampány célja mindenkinél az új márka bevezetése a piacra, indulás 2027. január 1., hogy a cél és az időzítés tiszta legyen. Bekerült „A deck váza” bevezetőjébe, a 7. (Kampánycél és fő üzenet) és a 9. (A bevezetés menete) sorba (`DECK_OUTLINE_INFO`, `DECK_WHY`). 5. diasor v5.4.
+- Oktatói kérés, 10:33: az 5. diasor zárásáról kikerült az „Előtte szerdán, 2026. december 9-én: Nóra: Prezentációkészítés” sor (`build.py` `close_slide`, csak az 5. alkalomnál). A `THEORY[6]` adat változatlan. 5. diasor v5.5.
 - 6. diasor (12 dia): 3 kis feladat: a készítés története; utolsó simítás és export; hangos próba (a szóvivői vázlat legfeljebb 19 dia).
 - `DELIV[5]`: „a 14 diás tenderdeck”. A közös CSS bővült (`.olg`, `.olt`), ezért az 1-4. diasor és a kezdőlap fájlja is újragenerálódott, a látható tartalmuk nem változott.
 
